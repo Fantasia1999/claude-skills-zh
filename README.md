@@ -2,6 +2,9 @@
 
 `alirezarezvani/claude-skills` 的中文翻译维护仓库（独立仓）。
 
+- GitHub 仓库：`https://github.com/Fantasia1999/claude-skills-zh`
+- 站点地址：`https://fantasia1999.github.io/claude-skills-zh/`
+
 ## 目录结构
 
 - `translations/`：翻译后的上游 Markdown 内容（保留相对路径）
@@ -44,3 +47,4 @@ python3 scripts/build_index.py
 - 需要安装并登录 `gemini` CLI。
 - 脚本不会传入 `--model`，由 Gemini 自动选择模型。
 - 建议显式传入 `--upstream`。
+- 已包含 GitHub Pages 工作流：推送到 `main` 后会自动构建 `mkdocs.yml` 并发布站点。
