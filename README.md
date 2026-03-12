@@ -3,7 +3,7 @@
 `alirezarezvani/claude-skills` 的中文翻译维护仓库（独立仓）。
 
 - GitHub 仓库：`https://github.com/Fantasia1999/claude-skills-zh`
-- 站点地址：`https://fantasia1999.github.io/claude-skills-zh/`
+- 站点地址：`https://blog.zhuomu.xyz/claude-skills-zh/`
 
 ## 目录结构
 
