@@ -1,0 +1,1406 @@
+{
+  "files": {
+    "AUDIT_REPORT.md": {
+      "src_sha256": "3a5f8b8dc90f0eb1c911b9684d89c7a3c125feb36f63a42be2a6d5f71e0f1a28"
+    },
+    "CHANGELOG.md": {
+      "src_sha256": "e8e0428607f039457a50710032d03fc2085f062efddb71d584951676bb33867e"
+    },
+    "CLAUDE.md": {
+      "src_sha256": "e8f805b2990f9692de5a7afc0f8a4db9cf823ba8615c8fd7fe2cfd68980109e0"
+    },
+    "CODE_OF_CONDUCT.md": {
+      "src_sha256": "66005da0688c5e174253c42c67c2d80de048d0e36c24376391195e483b530c08"
+    },
+    "CONTRIBUTING.md": {
+      "src_sha256": "a97e87a4f81ab0d2f3d66858d85209e090f21f066142be53a15243c1e6a5ffec"
+    },
+    "GEMINI.md": {
+      "src_sha256": "6cb79e606fd4f6cf5ff011ae9bc4798da6c10df3e6249b261bcda63ad4ce5703"
+    },
+    "INSTALLATION.md": {
+      "src_sha256": "f945fe74e1be8748f72c8aea68cb7f881b7bfdc0558037a3b2e598f7c511773c"
+    },
+    "README.md": {
+      "src_sha256": "1a3a27f6ee4a575420dcfe89059fe4cabefc5344e12bffe0282078dcf8a14092"
+    },
+    "SECURITY.md": {
+      "src_sha256": "544c5e1c1936c41a54b4d9ababc8e19a765d10295d3b350ee582785201de3cf3"
+    },
+    "SKILL-AUTHORING-STANDARD.md": {
+      "src_sha256": "aaeac08d6d900dcd7d07c886ac103efaf851dc856521198e3fd964d0ef8d02f3"
+    },
+    "SKILL_PIPELINE.md": {
+      "src_sha256": "71e3342f4c87741b0681234d6cb788932a4595e287b9d51269ca8223fb2330fa"
+    },
+    "STORE.md": {
+      "src_sha256": "9a58668325bc8828ec9abefa039f4fee32c52a467ceb48ccd28b4f23ada6acdb"
+    },
+    "agents/CLAUDE.md": {
+      "src_sha256": "da5102b2f908c5aca1f1b9f0891a83eaeeefd7942ea9b4c1af5615928150d5f3"
+    },
+    "agents/business-growth/cs-growth-strategist.md": {
+      "src_sha256": "5f1cff9f0acef761284b8d3923359baa7656dd8d277a9cfae3cb707697af31b6"
+    },
+    "agents/c-level/cs-ceo-advisor.md": {
+      "src_sha256": "0526028cade4010708eed8ed5f3eaa84774cf63f2f626280513545d1a481f206"
+    },
+    "agents/c-level/cs-cto-advisor.md": {
+      "src_sha256": "ee336ba892d55a319273258beb9894257ed80698e45e4f040e970d18bbad6ac0"
+    },
+    "agents/engineering/cs-senior-engineer.md": {
+      "src_sha256": "a7ec2643f49be61a4e56a7ea6dbb73126a6fa51e8752270e58c7eda88acb1c14"
+    },
+    "agents/engineering-team/cs-engineering-lead.md": {
+      "src_sha256": "6e8735b123209caca44cdbbed91a02bcc0d2bd2b390d930e4290bf3e6605bd9a"
+    },
+    "agents/finance/cs-financial-analyst.md": {
+      "src_sha256": "9a931e71258dfe4f1e697337390d64ff21b7b9d0a7c9312bcf96bb6093b5a090"
+    },
+    "agents/marketing/cs-content-creator.md": {
+      "src_sha256": "7d50390e4b573951f51147ba3a02586b1cd8a391f0d25dd892081cb677aa1e73"
+    },
+    "agents/marketing/cs-demand-gen-specialist.md": {
+      "src_sha256": "9e14dae3f896fee6cf174046471befa775002e9c99e50b34440441f6788466a5"
+    },
+    "agents/product/cs-agile-product-owner.md": {
+      "src_sha256": "6a11085f61035f86e775ed8b2588f5c312120064877b531ae779e8840cf0bc2a"
+    },
+    "agents/product/cs-product-manager.md": {
+      "src_sha256": "7c52281c3352548e97ccae25f750d66addc3cdef79b683acbb350b2d276f7f0a"
+    },
+    "agents/product/cs-product-strategist.md": {
+      "src_sha256": "8cb1daa170990dbb9a57b0193740aeaf65e829af0eaee7c9a36a648634008c99"
+    },
+    "agents/product/cs-ux-researcher.md": {
+      "src_sha256": "1a12d082f9375585bee2c3d67d3f566897f680be0cf13d714f5fbab005deb27c"
+    },
+    "agents/project-management/cs-project-manager.md": {
+      "src_sha256": "cceecd75f16ea555c0229c50c435e0bb85797405bae5e802af7ee40d04767ad3"
+    },
+    "agents/ra-qm-team/cs-quality-regulatory.md": {
+      "src_sha256": "9733f01a16cbee5e8248329cb76ff2b0e6f02f37b11bb50b87d9a3fcafd99367"
+    },
+    "business-growth/SKILL.md": {
+      "src_sha256": "060546ae49db11f0f6411309104df37a2434378de07f2eb65a675437d18e3300"
+    },
+    "business-growth/contract-and-proposal-writer/SKILL.md": {
+      "src_sha256": "90c13b67e0921bc8ffc89b55f35a1a4b17734612ac27f2fb9c9529ce1c34ce75"
+    },
+    "business-growth/customer-success-manager/SKILL.md": {
+      "src_sha256": "ea53629ec26895fc84229d817f91512879be54331122521b180df3a568826546"
+    },
+    "business-growth/revenue-operations/SKILL.md": {
+      "src_sha256": "9ba340d0b1f3ff05eef9b8beef9de35a9f9082fef6cbc8cedd09022e4735c9b0"
+    },
+    "business-growth/sales-engineer/SKILL.md": {
+      "src_sha256": "c333999953f47a20c340611658610f21c0c5172e3b96b210f8cbf8ce65822560"
+    },
+    "c-level-advisor/README.md": {
+      "src_sha256": "f67a129c22872d321689f926c13fc05a6fca3f025d4abcb713f2596943c5cbcd"
+    },
+    "c-level-advisor/SKILL.md": {
+      "src_sha256": "b52cdfdcb5897ad964d4a2ad170bc0ec1682ffcf86ce4ddd6171db64b2eab510"
+    },
+    "c-level-advisor/agent-protocol/SKILL.md": {
+      "src_sha256": "41d1f49424d78cb002b8ffd10a7f279caafb8812e4518c3e89bff77a37e8687f"
+    },
+    "c-level-advisor/board-deck-builder/SKILL.md": {
+      "src_sha256": "3e14805bd4fe6f631ad14b402501a15869fa0abd707ed0ce6021b016990b5576"
+    },
+    "c-level-advisor/board-meeting/SKILL.md": {
+      "src_sha256": "23d2c7b2e54472d7a13d71b679c09a337f4adb17d41e5b85cee757c8aecc0a8d"
+    },
+    "c-level-advisor/ceo-advisor/SKILL.md": {
+      "src_sha256": "e2e77bebd0367a26b2f3ac79593588bdbc2c0d4cf9c2d1f7e1181fd9ac9d9276"
+    },
+    "c-level-advisor/cfo-advisor/SKILL.md": {
+      "src_sha256": "2cfb3a9a576ef913935e643c2816f3deb321c579e8505cd347269e0aa60f6e52"
+    },
+    "c-level-advisor/change-management/SKILL.md": {
+      "src_sha256": "309d1563533a38d84bc13c0e32c46dcda4c9fade3ee1fad22997ed3ff0af30f6"
+    },
+    "c-level-advisor/chief-of-staff/SKILL.md": {
+      "src_sha256": "e4a798c730e9266c7f9d99975d44725793e1eaf85fa64bdbdaa14c73b7e50b76"
+    },
+    "c-level-advisor/chro-advisor/SKILL.md": {
+      "src_sha256": "3dff44ccca6529cf5d7d66f7d8f595aedc4214ccccdc6b17d867318b692e7163"
+    },
+    "c-level-advisor/ciso-advisor/SKILL.md": {
+      "src_sha256": "53b299c60a1b27143ae5a11c23f36a8a0226a1fed399b7201cfe3be9d1b7b285"
+    },
+    "c-level-advisor/cmo-advisor/SKILL.md": {
+      "src_sha256": "59ab68b798e5072b97ecd2fb5bb638b060f62f2e2add035ce8a18f8912caa138"
+    },
+    "c-level-advisor/company-os/SKILL.md": {
+      "src_sha256": "beb4f6dac3dc1380548230bd278664e850af7bd8930142be2e2051f97bd85b6f"
+    },
+    "c-level-advisor/competitive-intel/SKILL.md": {
+      "src_sha256": "35de4f8b3c9924f1b355773a295efc4807b278f67eb97b924993318d39d46467"
+    },
+    "c-level-advisor/context-engine/SKILL.md": {
+      "src_sha256": "1a1660d0c0b7c4f4f71c8e6a2d0a8ccfb5b1e9dcdaa69a4ed27133537b47909c"
+    },
+    "c-level-advisor/coo-advisor/SKILL.md": {
+      "src_sha256": "f0595e2db3f468ce592e9c4f278e5262ed5d44174561fa7f1ddad366575cf64f"
+    },
+    "c-level-advisor/cpo-advisor/SKILL.md": {
+      "src_sha256": "83cd48fd19dc630ced093a647452ccde867750955fb99b2bec9cbb76d082ad87"
+    },
+    "c-level-advisor/cro-advisor/SKILL.md": {
+      "src_sha256": "b4ca76823260e11e91e7ae3a96a3f146a6304a3c808dc8b1b07af70aafe8ce40"
+    },
+    "c-level-advisor/cs-onboard/SKILL.md": {
+      "src_sha256": "56d2878d152286d5b502da87f06f82464165c20413d4b3c82cc552e55ddccf68"
+    },
+    "c-level-advisor/cto-advisor/SKILL.md": {
+      "src_sha256": "66a5fe954ce092695fb01afb488d878bfb5c5da5ec864fd8693faa5983b054fa"
+    },
+    "c-level-advisor/culture-architect/SKILL.md": {
+      "src_sha256": "7d057648e470951de883cc00c8078640fadc0dfc38cdaaac4e26435d2caec2a0"
+    },
+    "c-level-advisor/decision-logger/SKILL.md": {
+      "src_sha256": "dcddea78b127aeabf0497de062f7b7a70c28a241512591027537781957e2bef7"
+    },
+    "c-level-advisor/executive-mentor/SKILL.md": {
+      "src_sha256": "f4c185d6d394b8f16aada6093ed396cc8d8ff96463f4328544232d9efebc75b2"
+    },
+    "c-level-advisor/executive-mentor/skills/board-prep/SKILL.md": {
+      "src_sha256": "fd7a60cf4b03ff416ccb070eff4d03254d22426e441efec5237cd102f18b49a5"
+    },
+    "c-level-advisor/executive-mentor/skills/challenge/SKILL.md": {
+      "src_sha256": "4396fc24620b396cf3821aea252a126ac0b9d7440da8c79af13d469da3a52d55"
+    },
+    "c-level-advisor/executive-mentor/skills/hard-call/SKILL.md": {
+      "src_sha256": "0bb2fcda2ac166e3d2479122524551603bbf2a23dbfca1e10d770942bc95a990"
+    },
+    "c-level-advisor/executive-mentor/skills/postmortem/SKILL.md": {
+      "src_sha256": "a43120d90c88d3b91442fb87e8365cbe62f80d32c9f3069fbbdcd2d29961cc8e"
+    },
+    "c-level-advisor/executive-mentor/skills/stress-test/SKILL.md": {
+      "src_sha256": "5602a4292ac2eb4606ad9655589ab244a52d0fe352cf83a0fa8ff0393be1e56a"
+    },
+    "c-level-advisor/founder-coach/SKILL.md": {
+      "src_sha256": "5dddb18187c7bbbcb91bcbed07eff1bf739ffa20b91668e09f89743c4255a230"
+    },
+    "c-level-advisor/internal-narrative/SKILL.md": {
+      "src_sha256": "1c3558eddccc7547fea27a6f25875c9861e32d5899db5f027b71d3c2036d922e"
+    },
+    "c-level-advisor/intl-expansion/SKILL.md": {
+      "src_sha256": "4ff404139d02174ca6151c3e0ee7f65b199fce7cf2afb16fe567709381ad390c"
+    },
+    "c-level-advisor/ma-playbook/SKILL.md": {
+      "src_sha256": "bf7a04674a14a133cf79e0e9b7cd971208c125a40fab98113091e7933b6736e8"
+    },
+    "c-level-advisor/org-health-diagnostic/SKILL.md": {
+      "src_sha256": "4aad7bc007d4de8d585a746dd0253d01b3ff5e36a2c2de8d6bca5abff07040ef"
+    },
+    "c-level-advisor/scenario-war-room/SKILL.md": {
+      "src_sha256": "9d39d5092c1b1da0b1580a845ec004ec8ae44d279e0d1595b43c8c2dd20b99bf"
+    },
+    "c-level-advisor/strategic-alignment/SKILL.md": {
+      "src_sha256": "b6c7a58907851b103de7c46c2b9063362fc61d7d1e450fc612710f4fc04ea6ab"
+    },
+    "commands/changelog.md": {
+      "src_sha256": "77bc75d1d1bf2b6299f09775203b3c03123d7c7aa2c0c25f3f754d66cf6a978b"
+    },
+    "commands/competitive-matrix.md": {
+      "src_sha256": "894a703927f091abb305b2a979ff4c47b17c280f373145c82fc2d190cc0cffb1"
+    },
+    "commands/financial-health.md": {
+      "src_sha256": "46fc712983bf619e0b96814377dfeda112193ae04358ea00497de2126c7108e5"
+    },
+    "commands/okr.md": {
+      "src_sha256": "928a2e572f31380371fc6ab301657c89b1622f67d6f486c90844b99055574b81"
+    },
+    "commands/persona.md": {
+      "src_sha256": "8655848770e74e2322cc4d7ac3f34ef43879d8951f708207df14948f8b94fd3c"
+    },
+    "commands/pipeline.md": {
+      "src_sha256": "0572f0177a53d2047f5199fd334272df3d596cbb7a614e44621f5642d641de51"
+    },
+    "commands/project-health.md": {
+      "src_sha256": "3a386eb9148ee015eeb5c480cdc4f19fe368842055490f3736218acd73a1444a"
+    },
+    "commands/retro.md": {
+      "src_sha256": "075140dd002f279ec8e1354d844c5e9aecd4714c879eee7c305a24f9798fa397"
+    },
+    "commands/rice.md": {
+      "src_sha256": "24c45602c0db7530b7d9392c6751b77e00ec6a0e10b0c5ae798a3d2a454fc76a"
+    },
+    "commands/saas-health.md": {
+      "src_sha256": "ee9d54ca64c0998711f8ffec64c8120168961afc8c34eed9fc055c10fd0b7801"
+    },
+    "commands/sprint-health.md": {
+      "src_sha256": "2593a3321039006e6308b2ca8ce44e6300a33cc802ea87ad9d39f0c72160abba"
+    },
+    "commands/tdd.md": {
+      "src_sha256": "64ed65e1af2d49612bfe56f73d35aa26e7088031a972a8c8d61c9f790bcf42ec"
+    },
+    "commands/tech-debt.md": {
+      "src_sha256": "500da88bc507441e44f87c717ad4cc64196f336414a729a6d9f299af2ea31e7e"
+    },
+    "commands/user-story.md": {
+      "src_sha256": "5f883be50e79beb2757624891701132a64c26296f09cecbe461aa916ccff1029"
+    },
+    "engineering/SKILL.md": {
+      "src_sha256": "d3c7a07a20187a9119c0c0d80788bf4d3bbfdef319b53d905d796186411fb532"
+    },
+    "engineering/agent-designer/README.md": {
+      "src_sha256": "c825124b0a6ae2649c335933657fef765b9911b79fa838b4969683588c175bfa"
+    },
+    "engineering/agent-designer/SKILL.md": {
+      "src_sha256": "05663ee84b863e9316c28438f1938f4f96f49d8259cab7bd3cd44176dfb90109"
+    },
+    "engineering/agent-workflow-designer/SKILL.md": {
+      "src_sha256": "29e76f35b92a2ea8947814f72f12a6bc6e99a26834e01d70cf19003049c9f4e3"
+    },
+    "engineering/api-design-reviewer/SKILL.md": {
+      "src_sha256": "c7b56b9222e569c2cd1bed40cd1a34ef8c1b242c558187f7f187e11585221f90"
+    },
+    "engineering/api-test-suite-builder/SKILL.md": {
+      "src_sha256": "e961269b5f0dc4da5ffd7749403c0bba83cd0384e298cf43777318a20cbd7f95"
+    },
+    "engineering/changelog-generator/README.md": {
+      "src_sha256": "978a125d5ba657c96e8e30c1d3a964baddbaa8125ef24e46563581b274a18b56"
+    },
+    "engineering/changelog-generator/SKILL.md": {
+      "src_sha256": "86013a52524fc707a4154894ed9dc0f1c9ef7c5a896f4e314384de37f84ce456"
+    },
+    "engineering/ci-cd-pipeline-builder/README.md": {
+      "src_sha256": "1917d070634459f97f53cf85231b8a679f927f9026cb1c4c9def8f5fcd94fa3f"
+    },
+    "engineering/ci-cd-pipeline-builder/SKILL.md": {
+      "src_sha256": "2d94e21067e4845ec5ac9985caf0a9ce650f6ab8d8de0675c67802a6c02b9f80"
+    },
+    "engineering/codebase-onboarding/SKILL.md": {
+      "src_sha256": "9414a2ac973723590f5e081c987e882f5f8597ef9b3d1e8dd991922320d9e60e"
+    },
+    "engineering/database-designer/README.md": {
+      "src_sha256": "18264cfce2a0cf29a83902a64909944eac6a6d3ae50d6366f307a6fd97c0bbb5"
+    },
+    "engineering/database-designer/SKILL.md": {
+      "src_sha256": "1dec8df2af568298d480f108aa2126143de98bb58a509e56202021de3137bcb7"
+    },
+    "engineering/database-schema-designer/SKILL.md": {
+      "src_sha256": "3f2282ec8135dfdfbb582b08e8f2215d0239e56f8dbf8f9bdd66fa4a367cb0ec"
+    },
+    "engineering/dependency-auditor/README.md": {
+      "src_sha256": "023b2506b44dd23c791664e91f1836f9795450333565762cf86267adee8cddbb"
+    },
+    "engineering/dependency-auditor/SKILL.md": {
+      "src_sha256": "61f9dfead1081e95f34fa58710be684577ab9e42583ef54fbe412cb5bfbe8896"
+    },
+    "engineering/env-secrets-manager/SKILL.md": {
+      "src_sha256": "be524017d9d9291fed9a6bfab3c58981b55b22ba71b24fb2af580a773bc27d81"
+    },
+    "engineering/git-worktree-manager/README.md": {
+      "src_sha256": "f50d318567114db46620ce72137a61e781e93b00cefa7e750380bd07aa8c6d49"
+    },
+    "engineering/git-worktree-manager/SKILL.md": {
+      "src_sha256": "c105b932e1fcb716453374e8c51bf3d81a32732ee6155fdfe4cb37504615d2e4"
+    },
+    "engineering/interview-system-designer/README.md": {
+      "src_sha256": "7e6953a196646f65ed31360abe3a183ce9de58eb77783644a455d88cd14a9647"
+    },
+    "engineering/interview-system-designer/SKILL.md": {
+      "src_sha256": "ebe540fbec3b46acf9ac9501a9053d05fa605967d2849bcbce6b9230958ff077"
+    },
+    "engineering/mcp-server-builder/README.md": {
+      "src_sha256": "a304965762e4eba1ba35d1056fca2ee1d0aa519e8dd151d4186b20fa0245720a"
+    },
+    "engineering/mcp-server-builder/SKILL.md": {
+      "src_sha256": "bd747a90da125ca1a4463fa8ff9d368b7c839182153bd8aefba50ffa8d4feb9f"
+    },
+    "engineering/migration-architect/README.md": {
+      "src_sha256": "828020e15870be2982f07049eeb96f4c6530394a5f8376aeddbcbc116c5fba0c"
+    },
+    "engineering/migration-architect/SKILL.md": {
+      "src_sha256": "3eb9c655cbf90734a4b168305efa6af7d54b9d8d07bb1e442586e4a2f172b676"
+    },
+    "engineering/monorepo-navigator/SKILL.md": {
+      "src_sha256": "7d179c201204c5f948300dd9a2c9ac6158c7983dd6311366a2e2edc0ebea4c1c"
+    },
+    "engineering/observability-designer/README.md": {
+      "src_sha256": "3f8de7f4215e895d48af660bc964f301315e38f9463014b2bd72f3a63283d422"
+    },
+    "engineering/observability-designer/SKILL.md": {
+      "src_sha256": "f36d013f021161e5ee809a57883093cf849b90b7bb7f5928dd2c87abb620ca06"
+    },
+    "engineering/performance-profiler/SKILL.md": {
+      "src_sha256": "21c15ecdc066f3c49be69cdfd1907e95d8e2cf2ecbe76f77337e88d1c086264a"
+    },
+    "engineering/pr-review-expert/SKILL.md": {
+      "src_sha256": "1062533f745dd985b5b0b6fbc1905134337b4bb27b654ff0b9a5fafd42d5fc3c"
+    },
+    "engineering/rag-architect/SKILL.md": {
+      "src_sha256": "f00c64ca17105704faf6573e77295dbddb07f59320b48bf75e5eafc164df0276"
+    },
+    "engineering/release-manager/README.md": {
+      "src_sha256": "a9743dd563d62fa68c726aded2ab783e6f756627ed787b7291c7e0a76b94417d"
+    },
+    "engineering/release-manager/SKILL.md": {
+      "src_sha256": "c44236a16e14a2d3596e4af7c26040defa3ea168cdabd4ec06e5ddd3fcaed0f0"
+    },
+    "engineering/runbook-generator/SKILL.md": {
+      "src_sha256": "cc76b0e0ac8c7c7c5ef8515fb420e4e0e8e61c0f1bfcf0d8a2ac038a0942b153"
+    },
+    "engineering/skill-security-auditor/SKILL.md": {
+      "src_sha256": "c77de17d40f8c845ed7fc622e6eb90b4114b68b9021a0f0ee35eba691cd31277"
+    },
+    "engineering/skill-tester/README.md": {
+      "src_sha256": "b02483e58b14a85d48fa11f7b171a9f71c6ba5c82020bbef3a073ca96d9e6765"
+    },
+    "engineering/skill-tester/SKILL.md": {
+      "src_sha256": "f9e6b5d32f3dca69304e3090ad13da1d6d0bb26035ec6791bf7f30f049c28aa9"
+    },
+    "engineering/skill-tester/assets/sample-skill/README.md": {
+      "src_sha256": "c187758ccfd99b9748dcb8974f9469dee79b128c0b93a7c9df8c3b8d0b824dcf"
+    },
+    "engineering/skill-tester/assets/sample-skill/SKILL.md": {
+      "src_sha256": "8365a36db737bcb0abf83efea91d3bb513aea1699a0017ccc74e727941fdd1a6"
+    },
+    "engineering/tech-debt-tracker/README.md": {
+      "src_sha256": "1a847da1e467f753b06493160a66d59ed808025007ecbc4f50832fd62f314c38"
+    },
+    "engineering/tech-debt-tracker/SKILL.md": {
+      "src_sha256": "d695e4640c01442016b1268646a3dc975fd0a95ef56e5bf29d17e7ea3e35d0c8"
+    },
+    "engineering-team/README.md": {
+      "src_sha256": "6ba649e9cd6215ca0e02775c066eee7815fbfc4bbf7642fb5ea555b354fc5bd9"
+    },
+    "engineering-team/SKILL.md": {
+      "src_sha256": "34dc9d450a660a8eac2a4783936383ca76b58e3812eb7ba9cf299f44b2e7bc38"
+    },
+    "engineering-team/aws-solution-architect/SKILL.md": {
+      "src_sha256": "4d5f067b82f3ea77d3ed6356eb18e6cda86126a2b36f9e53b7614bbc149e973c"
+    },
+    "engineering-team/code-reviewer/SKILL.md": {
+      "src_sha256": "5af403bfcf8516c2cccf2d4c59a7c0fd04f30533ea738f968ce46c85741bbe5c"
+    },
+    "engineering-team/email-template-builder/SKILL.md": {
+      "src_sha256": "299f5a2e8d9efcd6983d48348b9c8d2f9d3c8136c586b2febce556b9945432c5"
+    },
+    "engineering-team/incident-commander/README.md": {
+      "src_sha256": "063366eee36c7a7943aa951e1289d257434c382a35bc66e3cabd83b961740fdd"
+    },
+    "engineering-team/incident-commander/SKILL.md": {
+      "src_sha256": "3af64576c65e062bf1b5836c00ef06bbf29080969ec94515606b7ce596001f88"
+    },
+    "engineering-team/ms365-tenant-manager/SKILL.md": {
+      "src_sha256": "eb4311f691711e85577dec761f2627b380deb0e50ffcedf490e73788251fdcc6"
+    },
+    "engineering-team/playwright-pro/README.md": {
+      "src_sha256": "c057b8fdcd414de1b9c059219c9237eb7e036612c1a12e13e289f9c3e6587c21"
+    },
+    "engineering-team/playwright-pro/SKILL.md": {
+      "src_sha256": "93bafbd0c5c3ce34565025c15d9294ec05d518bcb509c2da745b6920a72fa13c"
+    },
+    "engineering-team/playwright-pro/skills/browserstack/SKILL.md": {
+      "src_sha256": "70e12e32f9ed0eec5e2d447e1c58d53744c71bccbda4f36d5ddc1e655367a931"
+    },
+    "engineering-team/playwright-pro/skills/coverage/SKILL.md": {
+      "src_sha256": "a3a5c9728f6df53f0eb13038f73a0ae0ee507d96a088eb396c443ed9251a4221"
+    },
+    "engineering-team/playwright-pro/skills/fix/SKILL.md": {
+      "src_sha256": "1374297e8c327505bc7df63dd2e7390c6e205d1e1a613a0b7f4f07035bf373ff"
+    },
+    "engineering-team/playwright-pro/skills/generate/SKILL.md": {
+      "src_sha256": "887631ba5b85ebc00ee70528440a954ff7b7a2be51d42a6f634f02c738bd52af"
+    },
+    "engineering-team/playwright-pro/skills/init/SKILL.md": {
+      "src_sha256": "5fdd3d8e0da6ed676cb9e1ac359a00d67f0c1c11c13b83a983f5796820b8a188"
+    },
+    "engineering-team/playwright-pro/skills/migrate/SKILL.md": {
+      "src_sha256": "1a1ccf89e3dd94bfcce5869459499d3cb6f11eb888ad023fe7675e024664b430"
+    },
+    "engineering-team/playwright-pro/skills/report/SKILL.md": {
+      "src_sha256": "d1ba6caafa62ec1f117cce2ad9abd132c7f54a702acba6fee581d9318a83bc3c"
+    },
+    "engineering-team/playwright-pro/skills/review/SKILL.md": {
+      "src_sha256": "830d7e25e023fc28a3879b62ef2d07e321f1382392b7c9605c59cce85422224e"
+    },
+    "engineering-team/playwright-pro/skills/testrail/SKILL.md": {
+      "src_sha256": "4f94a5087913ccf3b8ff64c06d09a9774ce97025f9b3a2d414b4013e6490bcbb"
+    },
+    "engineering-team/playwright-pro/templates/README.md": {
+      "src_sha256": "8fc0cf090e77992eaed9607b119d2870b8480b2fbe21b561d0cc76a65e75b6b9"
+    },
+    "engineering-team/self-improving-agent/README.md": {
+      "src_sha256": "2a182ab88038932173a9a5ea12b7d861441da577d50783d9702a3053f00b9ac4"
+    },
+    "engineering-team/self-improving-agent/SKILL.md": {
+      "src_sha256": "36a1a6f098d272d8ced2fec3baf54bf7f78bdf2749975a57ce499752eb86540f"
+    },
+    "engineering-team/self-improving-agent/skills/extract/SKILL.md": {
+      "src_sha256": "73d9f5ae92b7f43bb6bee091f2755cf291ccb7b66c38098296998c790d12cca5"
+    },
+    "engineering-team/self-improving-agent/skills/promote/SKILL.md": {
+      "src_sha256": "10118a43b4198c94efab909431bdb730e830ba915754c233bdf68b20ccc3adbc"
+    },
+    "engineering-team/self-improving-agent/skills/remember/SKILL.md": {
+      "src_sha256": "fc53d1f52144e192c9c792bb3cb96e6664b8d519d442f4bb1bd8c037582f7442"
+    },
+    "engineering-team/self-improving-agent/skills/review/SKILL.md": {
+      "src_sha256": "6129d6a5a03c05c5d913f58ea2d291c83fbb04dd00f3e66457c92bf8b335886e"
+    },
+    "engineering-team/self-improving-agent/skills/status/SKILL.md": {
+      "src_sha256": "cae49c01273d1da1597ae0754870b1cc5a3f7600f6cd6bb5e8fe5f89d163ec92"
+    },
+    "engineering-team/senior-architect/SKILL.md": {
+      "src_sha256": "559d402c361591423b22de37485ad3900b3aba8c437bed1ebf70aa4e828e0e22"
+    },
+    "engineering-team/senior-backend/SKILL.md": {
+      "src_sha256": "a2367766b21c3d147fe80423d3aafd6c4ea89ea7f38dbd0991ed5208d8ee05b3"
+    },
+    "engineering-team/senior-computer-vision/SKILL.md": {
+      "src_sha256": "a32df14f4dd022a0f8224c1a5dac4c66e8dafd1381e57956444a6ff69994787e"
+    },
+    "engineering-team/senior-data-engineer/SKILL.md": {
+      "src_sha256": "1d52f54bc6d455ff7809130b8e256fd2ff62ebe7be46f7ab92058050e5c846f8"
+    },
+    "engineering-team/senior-data-scientist/SKILL.md": {
+      "src_sha256": "70796644768d4f4dbe8bb102f66df2e3c9dcd7d1f708952305cf6aba589231b0"
+    },
+    "engineering-team/senior-devops/SKILL.md": {
+      "src_sha256": "cae9ef37460887e73de1a2fe8bb0e34bdf2d7d0371ae74dae2bc9bddf16d6eff"
+    },
+    "engineering-team/senior-frontend/SKILL.md": {
+      "src_sha256": "e411f22a52610499bbe04e1454304a5d4a2ce1096c5e4a68ee65fafa2e24d310"
+    },
+    "engineering-team/senior-fullstack/SKILL.md": {
+      "src_sha256": "60c29770d6f61ffe0987290cae609c9c105da03b56c27213231ea2bf9ba1aef9"
+    },
+    "engineering-team/senior-ml-engineer/SKILL.md": {
+      "src_sha256": "612ad6c37d6c1d6965add0f2319996c22d39d98346ee33a7e615b6d359e9eec0"
+    },
+    "engineering-team/senior-prompt-engineer/SKILL.md": {
+      "src_sha256": "aac39ea13a473850d79030f673c7f6499181907ea245ed29348a45cab32ad2d8"
+    },
+    "engineering-team/senior-qa/README.md": {
+      "src_sha256": "3e76a0c1e337f0c6530bf1ce178ef40e997e7fad59a0572fa1c5308996022d7e"
+    },
+    "engineering-team/senior-qa/SKILL.md": {
+      "src_sha256": "235a6d680774c73249f9084308c4c2ebd03b19bb51472526903895c725b4c332"
+    },
+    "engineering-team/senior-secops/SKILL.md": {
+      "src_sha256": "19e37d101ed330d2aa242de7e54ad867469e97926238d14c50acfff0547f43d7"
+    },
+    "engineering-team/senior-security/SKILL.md": {
+      "src_sha256": "cdbf580f4821ec19201e199e5f412a82b35eece4f24e68e6f654e3ecb5dae19d"
+    },
+    "engineering-team/tdd-guide/README.md": {
+      "src_sha256": "0d17c8ff5780c371d76a9e5caf026f145b007e0163fce4c6b5775c25df9cbc27"
+    },
+    "engineering-team/tdd-guide/SKILL.md": {
+      "src_sha256": "af695cf083568165356e1de870310885a978f4831d25abbf0c894e9f548b84e4"
+    },
+    "engineering-team/tech-stack-evaluator/SKILL.md": {
+      "src_sha256": "4bc1f2b465bc3bd4a41137a366f597b467c139c553c15965da84232c62ab9790"
+    },
+    "finance/SKILL.md": {
+      "src_sha256": "8046806fdb68d13f1062a7968a1f475070ded229102f8ad41d72a1699b295ba4"
+    },
+    "finance/financial-analyst/SKILL.md": {
+      "src_sha256": "da5bd3609ac7bc17d410de8c39c54048efdc94c62aa4c5ce794225a12d72907b"
+    },
+    "finance/saas-metrics-coach/SKILL.md": {
+      "src_sha256": "bc6fcf0302ee0e2cf88bb05a61a2dbd3301051e1f99155fbd664f14e9aab4291"
+    },
+    "marketing-skill/README.md": {
+      "src_sha256": "cbb9045c0c9d71234e98fd1d637f087bcabd3cc3fabdfd8a2539c5a0e0724cbc"
+    },
+    "marketing-skill/SKILL.md": {
+      "src_sha256": "842e91c1d79141446a5381e897da5ba0a442fbedab485c7fe83582393ec5a47b"
+    },
+    "marketing-skill/ab-test-setup/SKILL.md": {
+      "src_sha256": "fb41f1b16bcce1e872bf9809f2a6901604f9dfe5d919702c1d3acdfb2749c4a9"
+    },
+    "marketing-skill/ad-creative/SKILL.md": {
+      "src_sha256": "a8600035b366ec0e88fe4750ad5f1b9554e4585bcdec18cf9e0b0109abebfd07"
+    },
+    "marketing-skill/ai-seo/SKILL.md": {
+      "src_sha256": "558bd2e61bc511ec04df7212c51c0408061939d8fc806c6036594c40a2a20c5a"
+    },
+    "marketing-skill/analytics-tracking/SKILL.md": {
+      "src_sha256": "f5a9dabdd2fbec0f94ed3c5a418637bd1145a421d01b7ad27fb7bafddbcea912"
+    },
+    "marketing-skill/app-store-optimization/README.md": {
+      "src_sha256": "4c3289588110cbb07049b15e05b22a3e3c251e62305be94e3952195c36d701d2"
+    },
+    "marketing-skill/app-store-optimization/SKILL.md": {
+      "src_sha256": "05e10346aa393379a2b790e6c56568f2d24e8c56d271e728ff242c726e50f41a"
+    },
+    "marketing-skill/brand-guidelines/SKILL.md": {
+      "src_sha256": "2c4bce4eaf394a76d6e0f81394c2b13078153408f56cf4b7fe46d3bbb88eacd2"
+    },
+    "marketing-skill/campaign-analytics/SKILL.md": {
+      "src_sha256": "c2a7431cbe7e92b08802597f6c02bbd0f173aebe508a1fc7b067f082764c67c1"
+    },
+    "marketing-skill/churn-prevention/SKILL.md": {
+      "src_sha256": "e1c11f98244898fb72f5c1b5399320c15362e6667af2b28f6618da73aa238b30"
+    },
+    "marketing-skill/cold-email/SKILL.md": {
+      "src_sha256": "b4bf86b62092072a3208911274272ab88ebc33ec4fffd9f6d831812d007129a0"
+    },
+    "marketing-skill/competitor-alternatives/SKILL.md": {
+      "src_sha256": "ee634439556efa0fae567d376f3f22fc0701d71c62f0da87a488ff0a0eeb6619"
+    },
+    "marketing-skill/content-creator/SKILL.md": {
+      "src_sha256": "0f548f6236783d8cf0dcc3d4f793ea6072e67bfd4eba36f773137fcd810e4a00"
+    },
+    "marketing-skill/content-humanizer/SKILL.md": {
+      "src_sha256": "db9f91937cc90b820eaa40ea0c32e3e2185828d869cfe81eaa7c5f45edf861c3"
+    },
+    "marketing-skill/content-production/SKILL.md": {
+      "src_sha256": "fcdb58180ee566e76ea65e6a1b29fa31203497b5de3ef222834da33ddc870bc6"
+    },
+    "marketing-skill/content-strategy/SKILL.md": {
+      "src_sha256": "1d2f3513149f3f2c4c94de5cbfb216b882e0dd742cd180d10b4cd7c2f3631ef2"
+    },
+    "marketing-skill/copy-editing/SKILL.md": {
+      "src_sha256": "3ec6401ff5500c4f33b6336305940a083b90010704d1dc72186546f94e56f8af"
+    },
+    "marketing-skill/copywriting/SKILL.md": {
+      "src_sha256": "b0e54ed8248ac201537405f7a687b78cd0d8f866d0cf5e0920fe7ff9cacbdc60"
+    },
+    "marketing-skill/email-sequence/SKILL.md": {
+      "src_sha256": "501d159de909bfb4d0c9b86d8705db07e60f23e4a8a84c1439024b13d99145c3"
+    },
+    "marketing-skill/form-cro/SKILL.md": {
+      "src_sha256": "396e2d4a72173f3ca73de51f5728e1c88969dba2671deb3bffdcaa707d7982e1"
+    },
+    "marketing-skill/free-tool-strategy/SKILL.md": {
+      "src_sha256": "df6edc24876dc2fbb2463ab20a4b90f829f4c01322dbac28dea489854b8a2f68"
+    },
+    "marketing-skill/launch-strategy/SKILL.md": {
+      "src_sha256": "b0613b89a1eedc9e4c47f15e1073b05edd6f32ab18503008ede0f13dc7b4e9ad"
+    },
+    "marketing-skill/marketing-context/SKILL.md": {
+      "src_sha256": "f3004659a8efc11ff6b72ab48b6b977e6d45baedf4d47eaa4c248bf3d90e10e1"
+    },
+    "marketing-skill/marketing-demand-acquisition/SKILL.md": {
+      "src_sha256": "164ecb5a0ea49692f61cefccac760d15cd15392e1109ffebf14a4a09fcaa664c"
+    },
+    "marketing-skill/marketing-ideas/SKILL.md": {
+      "src_sha256": "1bdb8c3e96c115633d8b0269b48c5805870ad8e37f579f072eba782d813df26c"
+    },
+    "marketing-skill/marketing-ops/SKILL.md": {
+      "src_sha256": "9d1d6b00a7bd796d3a2d55d4b54324fffe8778b1a89879fe758bf157028a9c5e"
+    },
+    "marketing-skill/marketing-psychology/SKILL.md": {
+      "src_sha256": "71a2f8656a83e05c88a30068f11cd4494e66227cff44a609814344db4e0e88b0"
+    },
+    "marketing-skill/marketing-strategy-pmm/SKILL.md": {
+      "src_sha256": "da0d88832df6a10b675596e1def74732613b083eafbf6b6f350f671bab440f5d"
+    },
+    "marketing-skill/onboarding-cro/SKILL.md": {
+      "src_sha256": "80c4c37ab4f6ce5eb0653832dbeb32c92342bfb082ec7a86a600f3146ceb010d"
+    },
+    "marketing-skill/page-cro/SKILL.md": {
+      "src_sha256": "0aac332c7a74d3376b3d3a52320380e2388289125b9aa857d83657a970a43838"
+    },
+    "marketing-skill/paid-ads/SKILL.md": {
+      "src_sha256": "1384bd4020e3314da975463b3539aea05c6446fbc107cc0d07746ed7c0e25c44"
+    },
+    "marketing-skill/paywall-upgrade-cro/SKILL.md": {
+      "src_sha256": "c872964164f972d2fea80bf5daa8201591d03157add575b73c120fd825d00d89"
+    },
+    "marketing-skill/popup-cro/SKILL.md": {
+      "src_sha256": "c8af49f0c29b87c80b9e2d2f266f410d989a21ecee29b584e59e5e89a0d2f65f"
+    },
+    "marketing-skill/pricing-strategy/SKILL.md": {
+      "src_sha256": "29ede392d4167f3a417578eb009b6a47efddd30880a68951fcc1530b6ae171d2"
+    },
+    "marketing-skill/programmatic-seo/SKILL.md": {
+      "src_sha256": "5d87ce11beb037b388f0c330b814cb4b6f0e8238489a2baea8e7511fc32c1772"
+    },
+    "marketing-skill/prompt-engineer-toolkit/README.md": {
+      "src_sha256": "9c3a78ebb25a4903b3400e864d0fb537c943742dd22af774a3fe1c4dea79f33f"
+    },
+    "marketing-skill/prompt-engineer-toolkit/SKILL.md": {
+      "src_sha256": "de8dcd2886ea235b196d10f6f7f03c0432d8ffc450df51ed31d80beb4c7a4309"
+    },
+    "marketing-skill/referral-program/SKILL.md": {
+      "src_sha256": "44b1f7764f91f4ed969d749cb66e188873d9977bad065c36a0aae7c078a3be35"
+    },
+    "marketing-skill/schema-markup/SKILL.md": {
+      "src_sha256": "77afd49f598dec8c79ade7b5c548074bd750fb00d7364df71fc77b0c61c1e4e5"
+    },
+    "marketing-skill/seo-audit/SKILL.md": {
+      "src_sha256": "c315bb57cadb24676e3c3ab05759a45805a7120d596d387f8a20d8d1cf356027"
+    },
+    "marketing-skill/signup-flow-cro/SKILL.md": {
+      "src_sha256": "6d81e516dca411f4147950c86797992f5e62d20efe26d02d202fced300882f0f"
+    },
+    "marketing-skill/site-architecture/SKILL.md": {
+      "src_sha256": "0340a63ae0233f13a0aa646c1f03f41048c4c4e99e0d249148307890acd33896"
+    },
+    "marketing-skill/social-content/SKILL.md": {
+      "src_sha256": "02008f95432fd0c9088bccd71a3358b3ead1f06ac6115f3fe3fe5f562fc2da37"
+    },
+    "marketing-skill/social-media-analyzer/SKILL.md": {
+      "src_sha256": "4acd70137560c810b895a3d6dd2e631cc0ca3536d97e0a4e128c79ce65b2a713"
+    },
+    "marketing-skill/social-media-manager/SKILL.md": {
+      "src_sha256": "6d9d317be05e091584f546efa1cf2b3d8b52ea068adf98600f98b82be7f56aff"
+    },
+    "product-team/README.md": {
+      "src_sha256": "4d55bbf0a5a4970920b25e07f1e5fdffcae6863ebd6d8261661cea2d24fa3470"
+    },
+    "product-team/agile-product-owner/SKILL.md": {
+      "src_sha256": "8a79d08fa39ee8ee97c3e8637963d8dcd38c3611cef6b611fbaee49d61c264ec"
+    },
+    "product-team/competitive-teardown/SKILL.md": {
+      "src_sha256": "e7df2e7aa6afdbdf7fcdd0b755364a21b7ff726d64a57af1dd153e0e8a35134a"
+    },
+    "product-team/SKILL.md": {
+      "src_sha256": "ca4e317cce314cd11ee9af55c2006ea02da528c52cd3ffc137c6dcd1ef3e3ff6"
+    },
+    "ra-qm-team/README.md": {
+      "src_sha256": "c3a516924699dee8d15b2edc81c9e5748e07b14ab5a807b33f3eee59ced5663d"
+    },
+    "engineering-team/stripe-integration-expert/SKILL.md": {
+      "src_sha256": "2cb581f886622160dee2c77867be1fd12961eea9a9bc8dab1c6a033a4fea6254"
+    },
+    "product-team/product-manager-toolkit/SKILL.md": {
+      "src_sha256": "39dd480e8a03699d95ccf0aeb457a7e861e822ee77904c6f3ee2efbc0a24992f"
+    },
+    "product-team/landing-page-generator/SKILL.md": {
+      "src_sha256": "f5dd0d99d6b51c49d04c361e498a37410cacdfaabe08bf20976396f4df560452"
+    },
+    "product-team/product-strategist/SKILL.md": {
+      "src_sha256": "96762613353ca78815f60b316dbd63eca0a4269e36d2e611bb9d3c9a351953e5"
+    },
+    "product-team/ui-design-system/SKILL.md": {
+      "src_sha256": "dbd9673e4c6341849ef6ddca4455fee69c57768dba518d5b6d93d87d59aebf62"
+    },
+    "product-team/ux-researcher-designer/SKILL.md": {
+      "src_sha256": "930b60b47baffa313cc02b08689ac2b93be0a6e4b05dc8c12fbcdd43ebaa79a5"
+    },
+    "project-management/README.md": {
+      "src_sha256": "ad5d052fa59e7ac19e4307a6319341a48704c2debdca0e97179b319226b8f1c7"
+    },
+    "project-management/SKILL.md": {
+      "src_sha256": "ca377251ad488c005a613fcc32bca1da872a8aa87a4d7e2fad1fc4b3e537beb9"
+    },
+    "project-management/atlassian-admin/SKILL.md": {
+      "src_sha256": "bc24cd2ef3334fb2241bef0fcaa30c170bd578d7daf4cfa3c54932760dc0cb91"
+    },
+    "project-management/atlassian-templates/SKILL.md": {
+      "src_sha256": "985ea5590c8bf28b83a713f3e7342ce47ca77cba2df1e946121596998f5162d0"
+    },
+    "project-management/confluence-expert/SKILL.md": {
+      "src_sha256": "10ae44b6042d828abd4b7e00629fd20e22b8ee88e2daa7584cb8e96a359fa859"
+    },
+    "project-management/jira-expert/SKILL.md": {
+      "src_sha256": "4290d89e30f27dcb1b5ccb37c713d65ce57ab71efe2bd0eca39b6911cb08ef2b"
+    },
+    "project-management/scrum-master/SKILL.md": {
+      "src_sha256": "69ddc18426ea4775c3018ddf532a6c721d399fe7d9d3eec81acc7b326ca4a11e"
+    },
+    "project-management/senior-pm/SKILL.md": {
+      "src_sha256": "60ae71507d3752a1c7504ae92e0a503a2c00cb57c1d1a025fcacdd6b9cb02a8f"
+    },
+    "ra-qm-team/SKILL.md": {
+      "src_sha256": "ae4edc9c54990d8fca9575f9dfea364ba543066cf919af5b001391d43caa412e"
+    },
+    "ra-qm-team/fda-consultant-specialist/SKILL.md": {
+      "src_sha256": "ef9d07514ffc35982beedfbcd0cb3565ef6ba19f7ad8315e933754c16e67d5c0"
+    },
+    "ra-qm-team/capa-officer/SKILL.md": {
+      "src_sha256": "f7f5fddd7406abec862955e0a16183270bd6b99c96ad446da7248795bb4d2988"
+    },
+    "ra-qm-team/information-security-manager-iso27001/SKILL.md": {
+      "src_sha256": "dcfd6f81db6b69eadb6563826a3582e42f0a0ffa08499b2af759ab2b25f96ad0"
+    },
+    "ra-qm-team/gdpr-dsgvo-expert/SKILL.md": {
+      "src_sha256": "56d9cfc84b077a7a8b921d058e99e5208077ef686c718ff9de4cc139c7cf257c"
+    },
+    "ra-qm-team/isms-audit-expert/SKILL.md": {
+      "src_sha256": "99fddd2db9f85167eeb47474bf3b30eea28062377c8e14dc2f188c2607062e8e"
+    },
+    "ra-qm-team/mdr-745-specialist/SKILL.md": {
+      "src_sha256": "ed9c82ad05f2d8887992a051f138d3dc9e32c00f4926b885d989fb1f8e37a872"
+    },
+    "ra-qm-team/qms-audit-expert/SKILL.md": {
+      "src_sha256": "6b11bf3b68b2765c2849bf6fbb363f2c0bc4e28016bf3e6d959f454474a3dc14"
+    },
+    "ra-qm-team/quality-documentation-manager/SKILL.md": {
+      "src_sha256": "e53ee06ca46565f1283495b63c609ad944c6df7c91c62e12b6d4be651fb1ac4c"
+    },
+    "ra-qm-team/quality-manager-qmr/SKILL.md": {
+      "src_sha256": "126858ea50c9d3b3187163e518600cb326cee78412a98fbec1bfc9da83ae32ab"
+    },
+    "ra-qm-team/regulatory-affairs-head/SKILL.md": {
+      "src_sha256": "e2e4fa920a82cbc24f437fc5e2a8a1b1a219c61b81dbc5a5d9f7c86e56b08b4c"
+    },
+    "ra-qm-team/risk-management-specialist/SKILL.md": {
+      "src_sha256": "e25d6378e47f6dc44fc04b8cf53323872a32743717d26cd97d79f173f0d63ced"
+    },
+    "ra-qm-team/quality-manager-qms-iso13485/SKILL.md": {
+      "src_sha256": "56f9581740d866fe1116344ec4fc50a137edafc395c737803ffc66ed7329550d"
+    },
+    "product-team/saas-scaffolder/SKILL.md": {
+      "src_sha256": "7ac2dc5e06b9c7a7dfc79e4a3845109bfb18e45a20183872667e334d99ebd642"
+    },
+    "docs/agents/cs-ceo-advisor.md": {
+      "src_sha256": "6c128878dab17b135ac845d917cdc981542b7dd8673125e7d42842b6ec4595d4"
+    },
+    "docs/agents/cs-agile-product-owner.md": {
+      "src_sha256": "0eb1257db0869c7dfbec45047b6bce8ff1d5efa0c4586e000729f6444511d5a7"
+    },
+    "docs/agents/cs-content-creator.md": {
+      "src_sha256": "390f835495fc2ef623f3e1e9a2d206913863e5e409e4ae760a94e3382cdd45b1"
+    },
+    "docs/agents/cs-cto-advisor.md": {
+      "src_sha256": "8e1d00ff9b4e373e0807e1329303716ea2c1f13a6af98a2e807eaea9f0cad3ae"
+    },
+    "docs/agents/cs-engineering-lead.md": {
+      "src_sha256": "ea47daf9aa7058a0b59e17754ac531f13b40f8bd3e9281b31af589bf023bc4af"
+    },
+    "docs/agents/cs-demand-gen-specialist.md": {
+      "src_sha256": "157be2aeed052c5fac0a0134ee6b994be46d06cc3110548f6fbbffa9667b700f"
+    },
+    "docs/agents/cs-financial-analyst.md": {
+      "src_sha256": "a4a080a418d2006b16b4a2cc8ed00994ce4d8aa8df2a5b7d0992caf8ab634c32"
+    },
+    "docs/agents/cs-growth-strategist.md": {
+      "src_sha256": "dac184969f46260ecf749fa05848c54ebf96d6263367f1a80e300972cc9f6de6"
+    },
+    "docs/agents/cs-product-strategist.md": {
+      "src_sha256": "c864d9fa1a13ca9343fc82af815b87a64ec1fa81aebfa27c6f96640269a49e8f"
+    },
+    "docs/agents/cs-product-manager.md": {
+      "src_sha256": "d07da7ce805a9103c0b2b9e92bd1966cd2bd8246e7e174ddd6d5a381491727da"
+    },
+    "docs/agents/cs-quality-regulatory.md": {
+      "src_sha256": "0336694c352bb3c07afd46098787d3828457d3cef1ce6e7ce85aa6126a40c85c"
+    },
+    "docs/agents/cs-senior-engineer.md": {
+      "src_sha256": "3c95fdcef95f7305e0ce8ea8413f696f615e91a68c8ccc53d50a6c4aa1f77933"
+    },
+    "docs/agents/cs-project-manager.md": {
+      "src_sha256": "f1f188124e9777bbb674eb9f598d618a188f272d0428dc2dca48194b59c3ed0d"
+    },
+    "docs/agents/index.md": {
+      "src_sha256": "8c541ba461eefa742bcf81e43835a5db8fbd1a153cbd2005ff5b803b07bca2ff"
+    },
+    "docs/commands/changelog.md": {
+      "src_sha256": "36fc4e904e3ff93c004bb3b38b9256a0d53dcbbe71c4517b72a175dd69a2f258"
+    },
+    "docs/commands/competitive-matrix.md": {
+      "src_sha256": "7b7646b2d54df270a66cdd7a090f00e443d896f3b06f27579cea93b344f59ec5"
+    },
+    "docs/agents/cs-ux-researcher.md": {
+      "src_sha256": "6b49e28babf8f2738536a33284d7bdb74ebea3f0ea5bacc5d7f6f468ea01a63d"
+    },
+    "docs/commands/financial-health.md": {
+      "src_sha256": "407e75362321c8106e7961b9dbe0ffd1806a27a871c976f8112b8f277e0bb34e"
+    },
+    "docs/commands/index.md": {
+      "src_sha256": "c45b6c050adf8b39a840b7354fc61edf4bdace89ced3d0a4ac8fdf3697da18f7"
+    },
+    "docs/commands/okr.md": {
+      "src_sha256": "c72557e796292bcd24d26a05a1dc395f6f6d50f2212ccefc3ad198592eac2b4c"
+    },
+    "docs/commands/persona.md": {
+      "src_sha256": "db56a5b552a9ae639a67f30ad32855049e2f39cfc19e0f5070b3034383777dc9"
+    },
+    "docs/commands/pipeline.md": {
+      "src_sha256": "a67b6ad03ae31292e614ee4cd04b0877ac19129a2fb1f5364ee844cad766d210"
+    },
+    "docs/commands/project-health.md": {
+      "src_sha256": "2b897438206fcdb4d307f835eaa6856e5aa0e7c8763497755b13757387081627"
+    },
+    "docs/commands/retro.md": {
+      "src_sha256": "07e0ddb0f9afbe63fd150ce421cbd0b6ed174d27e820ecac80ac18bb15a0096e"
+    },
+    "docs/commands/rice.md": {
+      "src_sha256": "b915c5fab95a451afae39494296ad63437e5a2a5fdff7671923ca0dfa2ffa6d8"
+    },
+    "docs/commands/saas-health.md": {
+      "src_sha256": "5f028f484fe129a52c0eb6c94c5c1e1317b066ad056d152763a46cf4092a0fa7"
+    },
+    "docs/commands/sprint-health.md": {
+      "src_sha256": "d22e9c0116c87023fbfbc57a19f2049ef02de841bbc15b7e846fcd8836c63b36"
+    },
+    "docs/commands/tdd.md": {
+      "src_sha256": "ab4a5034d00326ad7f35d5e89598a02033cfd8a1e77dcfcf113684935a05c756"
+    },
+    "docs/commands/user-story.md": {
+      "src_sha256": "d1e019e448824d2f897bcf870c599945483ecdd7c2a86ce373a82c1ceac2629b"
+    },
+    "docs/commands/tech-debt.md": {
+      "src_sha256": "927111ac99e8bee8949f079167cf022c5b52303c2340b54a550549c0d707c1c9"
+    },
+    "docs/index.md": {
+      "src_sha256": "527d06dd34a2d7a164a57e5e55fc7ea3e03565edba9b69a4278fd2364ff008ad"
+    },
+    "docs/getting-started.md": {
+      "src_sha256": "174086d733653245544d3297d55bc77cf59490ce1f71210842ae9a4db8baaca0"
+    },
+    "docs/skills/business-growth/business-growth.md": {
+      "src_sha256": "6ef75d48525fd4a5b2eb0439a88b8158ab5c06a45cc532c4a53df2a569467ff9"
+    },
+    "docs/skills/business-growth/customer-success-manager.md": {
+      "src_sha256": "6670685ca7a85eaf4c9db053fe8e7ffcfd5f8a8bdad584a5ac5b4b9c7165da7f"
+    },
+    "docs/skills/business-growth/index.md": {
+      "src_sha256": "cddfb43c16dc2ca1bf04d4a4e1295cf634fdc90bdcbdaefe537576a0cfd62ab2"
+    },
+    "docs/skills/business-growth/contract-and-proposal-writer.md": {
+      "src_sha256": "880d9a2f88321615edc612ac24b812fd50dfd0033ddfbd55b921475351dd3421"
+    },
+    "docs/skills/business-growth/revenue-operations.md": {
+      "src_sha256": "b786e3a39293974dae64c979d64b59abe65330a2bc3d224b0af20a5e98b923c0"
+    },
+    "docs/skills/business-growth/sales-engineer.md": {
+      "src_sha256": "89ce96801854d1ce11d05e25bf3f4a39a8235ba4e3d045e26795854f613e85a4"
+    },
+    "docs/skills/c-level-advisor/board-deck-builder.md": {
+      "src_sha256": "b9711f83277265d9d97511ba19940e26894843a8dbfdb0d99234db97d3795209"
+    },
+    "docs/skills/c-level-advisor/board-meeting.md": {
+      "src_sha256": "6128cbc059e40cc71fe8b91b474df41e5600046fef8f38771af256e7bf1c9c1c"
+    },
+    "docs/skills/c-level-advisor/agent-protocol.md": {
+      "src_sha256": "67ac75309e8e69e6658da9c8ec3bc29e4ad978e0e75cef278b56c94e11f5a6e0"
+    },
+    "docs/skills/c-level-advisor/c-level-advisor.md": {
+      "src_sha256": "7c86c91d5a02d04499166347067fa087173773cd19ea3eb08eb5182ab026fbd3"
+    },
+    "docs/skills/c-level-advisor/cfo-advisor.md": {
+      "src_sha256": "451b986150698f7a024659aecfbc7019e70a8e829000fa23c26425d8aa54f92d"
+    },
+    "docs/skills/c-level-advisor/ceo-advisor.md": {
+      "src_sha256": "66f5318b19b37e7cdd3f0fde0db93e1525bdfc6ee66c0a1a70bbfbe2d094b434"
+    },
+    "docs/skills/c-level-advisor/chief-of-staff.md": {
+      "src_sha256": "0b03d10edc9457fdc37900f991f56ee39d5889154acc7ca95262663cd03a68a3"
+    },
+    "docs/skills/c-level-advisor/chro-advisor.md": {
+      "src_sha256": "d704b70da141e1801e4e84cc68d86d8f354443418a7d3c8b07d5c83f6665f290"
+    },
+    "docs/skills/c-level-advisor/change-management.md": {
+      "src_sha256": "7898315aef1b40f30aadb7c4904ac7bc77bfd80096fa765e2c5145eda34de467"
+    },
+    "docs/skills/c-level-advisor/ciso-advisor.md": {
+      "src_sha256": "78217a00fe9bac861928cb66fb9131e952e4e2e33d7e542c3bc96cbf78199838"
+    },
+    "docs/skills/c-level-advisor/cmo-advisor.md": {
+      "src_sha256": "e88da232949896e3e0880104a6a3a05c914d63552c0fa32ad589d0dfc07fba32"
+    },
+    "docs/skills/c-level-advisor/competitive-intel.md": {
+      "src_sha256": "fc6f6a79b688e51cd2904fce49aa0535929acda2d120cff4a79621f222850d6f"
+    },
+    "docs/skills/c-level-advisor/company-os.md": {
+      "src_sha256": "31f7b1783be470df2ff420a391877c3882bd0c78cabe003f7b313a1f22c1e54c"
+    },
+    "docs/skills/c-level-advisor/context-engine.md": {
+      "src_sha256": "dbb4c5f02c6e4a94f85e8d516d5aac2beeaeca2a07c4f7fe82bbbf0131991758"
+    },
+    "docs/skills/c-level-advisor/coo-advisor.md": {
+      "src_sha256": "ca4a8a48da7bfc5fb860371d41a09b408a7a71b8a6f1724b51d327af1767c581"
+    },
+    "docs/skills/c-level-advisor/cpo-advisor.md": {
+      "src_sha256": "6bcc8154e67993c0a2257dcb8b65c17725eb5b0927163182017754b71be2b699"
+    },
+    "docs/skills/c-level-advisor/cro-advisor.md": {
+      "src_sha256": "757f6fa7f20bc7a4db4142a17df264e67c57c9b6e0b7eee1c6f72e6bb75f17b2"
+    },
+    "docs/skills/c-level-advisor/cs-onboard.md": {
+      "src_sha256": "f6dd8f50ecbccca7b24faad101a6ee15595fe59b162cb6d1a0bc4252a8b2d9b4"
+    },
+    "docs/skills/c-level-advisor/cto-advisor.md": {
+      "src_sha256": "459ddb9b2af26c93465f01adcfcb8d1f349f14e4c4af77a3c4b47e39de4890b5"
+    },
+    "docs/skills/c-level-advisor/decision-logger.md": {
+      "src_sha256": "e269d274961cafd44f685a188850157679bc61a7bc50ed5eef8cf9692aa7a975"
+    },
+    "docs/skills/c-level-advisor/executive-mentor-board-prep.md": {
+      "src_sha256": "ec6da05e949ffdb8321fd75369bd2a9b991eee91a14cab6dbdaa4a7c2a02ac0c"
+    },
+    "docs/skills/c-level-advisor/executive-mentor-challenge.md": {
+      "src_sha256": "9b73283ef12ed1532150e484e093f066fdf16ab89500fa06d21cd86eb13c779e"
+    },
+    "docs/skills/c-level-advisor/executive-mentor-postmortem.md": {
+      "src_sha256": "bd38bc55572b9b9fb2ac28a935afa5821eecd9e290232e3e9760281c99a08071"
+    },
+    "docs/skills/c-level-advisor/culture-architect.md": {
+      "src_sha256": "2d9754fae712adf62360f30b276945938431e5696dfddfa71b5f7a761ee06427"
+    },
+    "docs/skills/c-level-advisor/executive-mentor.md": {
+      "src_sha256": "e3c12e8983c6dbf123fcc05f212664be868281b8db3e989014f57f6c35c96817"
+    },
+    "docs/skills/c-level-advisor/executive-mentor-hard-call.md": {
+      "src_sha256": "8e62d1c0a9b40ad0e582446c423a5c8f003c7c1c0bf6c93e2fd607e0eec937e8"
+    },
+    "docs/skills/c-level-advisor/executive-mentor-stress-test.md": {
+      "src_sha256": "a988e6289253e8e0e0186e8881ddc1629c5720858173c97aea07e3b7a5b9ab13"
+    },
+    "docs/skills/c-level-advisor/intl-expansion.md": {
+      "src_sha256": "d8a942c0117ce9d3bcde73d6bece2ade004e00479fd21fcddac32d4a80b8b845"
+    },
+    "docs/skills/c-level-advisor/internal-narrative.md": {
+      "src_sha256": "b593f10afa6053fed52eb2108d5e9525d2d1a72c8beb1cd6c201f2df10882bdd"
+    },
+    "docs/skills/c-level-advisor/founder-coach.md": {
+      "src_sha256": "86ec969d810ea0b78d48a67216940c12c78fb7cf72853f87a242709719f00e31"
+    },
+    "docs/skills/c-level-advisor/scenario-war-room.md": {
+      "src_sha256": "3c0407011d8a897be8682840c8ac6e7f4518c219ace19ee56d97dcbcb7b32629"
+    },
+    "docs/skills/c-level-advisor/strategic-alignment.md": {
+      "src_sha256": "73effe06058853b528a3944ab7f1eff32c00357615285f767fdb3de659c9b953"
+    },
+    "docs/skills/c-level-advisor/org-health-diagnostic.md": {
+      "src_sha256": "33155497e37b7c2fd9b8e363bc9e9d033c777fea95b0b1618d1aea49757dbc2f"
+    },
+    "docs/skills/c-level-advisor/ma-playbook.md": {
+      "src_sha256": "475b9822c8efd1951be50e2a5060995334eb3b3ba9d50900ffa3b0dfa5706f55"
+    },
+    "docs/skills/engineering/agent-workflow-designer.md": {
+      "src_sha256": "e0c2b33d34c3e41f5149bdb1a616b294b4bd5ad34242d73624bff16233c4defe"
+    },
+    "docs/skills/engineering/agent-designer.md": {
+      "src_sha256": "b317f95195b788c975f59901a838ed4bbacb659bf010b67799b2ac60a150dcaf"
+    },
+    "docs/skills/engineering/api-test-suite-builder.md": {
+      "src_sha256": "81ad03b2858b84fe90fe25a0418ff3083eb63e20544b345c9a3b614043eb4ea2"
+    },
+    "docs/skills/engineering/ci-cd-pipeline-builder.md": {
+      "src_sha256": "233a2f5ad2e9851e500ea04ab6cd45a1a5973e28cd87fd9efc27f722af43e2ec"
+    },
+    "docs/skills/engineering/codebase-onboarding.md": {
+      "src_sha256": "cf7039e284070d16dc1df6500219ad7deb223e0977f3342f43e5aa28a3397ae0"
+    },
+    "docs/skills/engineering/changelog-generator.md": {
+      "src_sha256": "bbaf5ed100f2272d88d2cc7a9a11119763729b03eccc11c47bc120ca018ed5ee"
+    },
+    "docs/skills/engineering/api-design-reviewer.md": {
+      "src_sha256": "4f8292d3010b8e55a512d6a379d34047d38d3db12d2a83d3c74c359d9aa25e2a"
+    },
+    "docs/skills/engineering/database-designer.md": {
+      "src_sha256": "d5a555c66e0b4643c89726ea3ac2706e5b18843a534d12fa30eb711a6dfcbd1b"
+    },
+    "docs/skills/engineering/database-schema-designer.md": {
+      "src_sha256": "591079006019fa59b3c584cd4aa23ece8d1a846d993c2f887a940c627f1fc3e9"
+    },
+    "docs/skills/engineering/dependency-auditor.md": {
+      "src_sha256": "2cc2f064959cd634471173702e0860a505e68546ae812346ec1e894635573d4a"
+    },
+    "docs/skills/engineering/git-worktree-manager.md": {
+      "src_sha256": "ce1c3fd60a491974444c9ea4cdb090dd1efc6df25e5948172e9da30f30e0ac4e"
+    },
+    "docs/skills/engineering/engineering.md": {
+      "src_sha256": "2a21d4999407d56dc084cf484d928e57a65550208c5fde9826ac702557837a42"
+    },
+    "docs/skills/engineering/interview-system-designer.md": {
+      "src_sha256": "52a0ee5afe80a6b671691a45310f3be72c718727a56ff4d6fbfcea1601ce85cd"
+    },
+    "docs/skills/engineering/mcp-server-builder.md": {
+      "src_sha256": "a7027a4a9642963e2fee9087da7e7f4c86842b13b85e14156a1c110e6d90ffde"
+    },
+    "docs/skills/engineering/env-secrets-manager.md": {
+      "src_sha256": "751756d87bdb42054ec5074d465d6257f4645e6db6fead682d527d1e6cb1e4e3"
+    },
+    "docs/skills/engineering/migration-architect.md": {
+      "src_sha256": "d0f6eefdba276b023fd39be7ee3d5442cf20cb0cb1ea7eb45e0cec541f8e33df"
+    },
+    "docs/skills/engineering/observability-designer.md": {
+      "src_sha256": "39c2396e2dcfb628ed32e544c52ffa4e457f2bb90a87d98aca6cab857ca5ed1f"
+    },
+    "docs/skills/engineering/performance-profiler.md": {
+      "src_sha256": "1846a3c3ca155e5f891254578e276481bbaabf25a0f3236bbc54c13401fbab0d"
+    },
+    "docs/skills/engineering/monorepo-navigator.md": {
+      "src_sha256": "1b831d79b313790f0e1f71f5aa636622bd14c3ab403b3e3e6d15c58f6792c4ab"
+    },
+    "docs/skills/engineering/pr-review-expert.md": {
+      "src_sha256": "f730ad2e821eb8420696ce6eac1e98bd147801129845d008b1b0edb56a0c7475"
+    },
+    "docs/skills/engineering/release-manager.md": {
+      "src_sha256": "3debba2f4ead0ea41919504a40140280607130c75c7c66993ede1267c33c6f92"
+    },
+    "docs/skills/engineering/runbook-generator.md": {
+      "src_sha256": "6e1a410b19e0a0f5076de4844f64ad454d9500c3d7753ce85db6cdc29d156173"
+    },
+    "docs/skills/engineering/rag-architect.md": {
+      "src_sha256": "9a8158adfbe3f53184afc26645f7530d5711f374e8352403409f1a2758b65d50"
+    },
+    "docs/skills/engineering/skill-security-auditor.md": {
+      "src_sha256": "9b2ba6c47bed1abb97926f65316482a3dc3982b6c03707aa9624e347df47b3d0"
+    },
+    "docs/skills/engineering/skill-tester.md": {
+      "src_sha256": "c34b44995697b2e37ca759a2933774ab9d2047545a9d1e457af480626df5d20d"
+    },
+    "docs/skills/engineering/tech-debt-tracker.md": {
+      "src_sha256": "67fc5f66b5cb848c70c0ac1e253bf013a01878034125432021a52c1ffc9c8803"
+    },
+    "docs/skills/engineering-team/aws-solution-architect.md": {
+      "src_sha256": "01c4eecef70c9e213a83ca58785a83748e0a7b97d8f82bc45741f4cc778db3e8"
+    },
+    "docs/skills/engineering-team/code-reviewer.md": {
+      "src_sha256": "2894f0b9c48d53380c8b04a852a72c23eafc661950cf3c16e34ab66a45e14410"
+    },
+    "docs/skills/engineering-team/engineering-team.md": {
+      "src_sha256": "5ba1825221f808064310a3b5a82c60edead3c37d789c7cc94c1e799f4f7c79d8"
+    },
+    "docs/skills/engineering-team/email-template-builder.md": {
+      "src_sha256": "1dd3bf3a69972eb70acc8fc149af321a1fa7fd85afa0a8ddfd7e26d2594b17e4"
+    },
+    "docs/skills/engineering-team/incident-commander.md": {
+      "src_sha256": "99da9d7b9fa26bbb26ffa21c376fd0ad5f5d1717a4fc22e8d4fcfbe4a1551527"
+    },
+    "docs/skills/engineering-team/ms365-tenant-manager.md": {
+      "src_sha256": "a1dce4712b5b6f6650d74fc2a818f5de7ef8b2618216fe753387fd24e3df5538"
+    },
+    "docs/skills/engineering-team/playwright-pro-browserstack.md": {
+      "src_sha256": "a71e8e11b89a2f86896781ac27d52b4cb28610aa358a37ff7fcbd46e376ca7a5"
+    },
+    "docs/skills/engineering-team/playwright-pro-coverage.md": {
+      "src_sha256": "6c02c54603d812f768cef07ca47d64e397050cb3ae2c6beb371d8d759a73d19e"
+    },
+    "docs/skills/engineering-team/playwright-pro-fix.md": {
+      "src_sha256": "65acb169c602ea412c06dc80db87129f40599786b5b0d0d3f8849f4a102cb11f"
+    },
+    "docs/skills/engineering-team/playwright-pro-generate.md": {
+      "src_sha256": "bd28eaf6fde94bf920c9d34ba79fdf9edb0c9a5a23a2305feb8113d380641eea"
+    },
+    "docs/skills/engineering-team/playwright-pro-init.md": {
+      "src_sha256": "37cd587cec7a83c854385089ba1eaba9a1de023300156ddd7b508c110b1a80b4"
+    },
+    "docs/skills/engineering-team/playwright-pro-migrate.md": {
+      "src_sha256": "b2d2a5a0165322b2061a1a5b86e1cb88a3084bada6409caffe05cb77968eb2c2"
+    },
+    "docs/skills/engineering-team/playwright-pro-report.md": {
+      "src_sha256": "961c855cdf5f53c8e71dcc57d3635f1eca425220fca3baddeb20e9a8c0da3613"
+    },
+    "docs/skills/engineering-team/playwright-pro-review.md": {
+      "src_sha256": "eb4488fbab166a6effc409b0670ed0b57260c403464ae0336b3719618b4437d3"
+    },
+    "docs/skills/engineering-team/playwright-pro-testrail.md": {
+      "src_sha256": "a5efb27477f56c5c667f604c22520a9d1a22b79cdd2dd4a2b77b98552a80c5c8"
+    },
+    "docs/skills/engineering-team/playwright-pro.md": {
+      "src_sha256": "9faf6f1c326c0b8fc82b4038afa7672d29d609bd79fc0371621da2a28ed5258b"
+    },
+    "docs/skills/engineering-team/self-improving-agent-extract.md": {
+      "src_sha256": "1155d621bdc9908ab8d27ae80c16cb6effd4021e6cfb4874f44bb888d1041dcb"
+    },
+    "docs/skills/engineering-team/self-improving-agent-promote.md": {
+      "src_sha256": "ad0a5ef7a9cd7d6599f7a9e9cca969b874a0e0d3eb6116d585408e99e77d7c3c"
+    },
+    "docs/skills/engineering-team/self-improving-agent-remember.md": {
+      "src_sha256": "279274b7de01c3d60ff5ee954f44a00652c3ca1db4f32e3207ea37b00d2442e2"
+    },
+    "docs/skills/engineering-team/self-improving-agent-review.md": {
+      "src_sha256": "21c125fce51454a95ed3842cfcf2ee16bfc7a53b574d455ba20966fcec2cb03a"
+    },
+    "docs/skills/engineering-team/self-improving-agent-status.md": {
+      "src_sha256": "ec16fac72a5510f09932174d52949b45d082f306db179105304967c8bc3d4daa"
+    },
+    "docs/skills/engineering-team/self-improving-agent.md": {
+      "src_sha256": "fbd502df6f9c6cb075dfd2828b1804c71a18e88bcd98cb041758352d3ca03223"
+    },
+    "docs/skills/engineering-team/senior-architect.md": {
+      "src_sha256": "60d29b20200ee24d1ee8f1c94bb9b7c87794fa6fa21b8591418f913b71538afe"
+    },
+    "docs/skills/engineering-team/senior-backend.md": {
+      "src_sha256": "04200d7861a3fc5a3b43a7d3173b75d5f83aa30af446703801c4704b1ae94605"
+    },
+    "docs/skills/engineering-team/senior-computer-vision.md": {
+      "src_sha256": "781baab442a8bbbe6a259b2ce53bf6b706d32cd0ad094e2af59a574be6a2e241"
+    },
+    "docs/skills/engineering-team/senior-data-engineer.md": {
+      "src_sha256": "860526a465db2aaa08005572ff7afef298ae513c1356f327b3f50508826ac699"
+    },
+    "docs/skills/engineering-team/senior-data-scientist.md": {
+      "src_sha256": "b59a89714aa3a33acf61ddf8d67f85f990563d66c79c02989258f2acfc5cdc4c"
+    },
+    "docs/skills/engineering-team/senior-devops.md": {
+      "src_sha256": "d9f818001d37a0af2864d2acdd74580c44ab82735b1dbcf906f9f852fde2ed4c"
+    },
+    "docs/skills/engineering-team/senior-frontend.md": {
+      "src_sha256": "894f084e3fe77e69e1eb394936d4485f1ec2e44bb69f315cedfd46959f73251b"
+    },
+    "docs/skills/engineering-team/senior-fullstack.md": {
+      "src_sha256": "15d7038af89bb2835eea76e77026be62b983faf8532ad08c6065a543d40c7cf5"
+    },
+    "docs/skills/engineering-team/senior-ml-engineer.md": {
+      "src_sha256": "fca8ea84591fdb7ad5c18fd7c758e82632b78d3b095463c5488a3a82867ecb56"
+    },
+    "docs/skills/engineering-team/senior-prompt-engineer.md": {
+      "src_sha256": "6a3fddd9cd6e36e015f8c8374eee539d7d1834b4cd318ca5dd0e30e7cdd0c8b4"
+    },
+    "docs/skills/engineering-team/senior-qa.md": {
+      "src_sha256": "3835fefbf7dac2ed3113a31ad7e655bb9eca63f6ca19bf798482b444982bd8dd"
+    },
+    "docs/skills/engineering-team/senior-secops.md": {
+      "src_sha256": "a4abf5ae946257f66841768ee10a67510e3cd2e2d131847ee6e65c6885328082"
+    },
+    "docs/skills/engineering-team/senior-security.md": {
+      "src_sha256": "36a5a73168a0166727e9b3190190954336af83d3c430c59f2af9bb7de518bfb7"
+    },
+    "docs/skills/engineering-team/stripe-integration-expert.md": {
+      "src_sha256": "ea93543cc0749a1c765791120ca761b7e49a1ff4f4ae4a2cd9ca7ab6213a088f"
+    },
+    "docs/skills/engineering-team/tdd-guide.md": {
+      "src_sha256": "2c80e92d53f0a432f97abc1601e45e5100b7672b7b949985a59a605b3ce22d11"
+    },
+    "docs/skills/engineering-team/tech-stack-evaluator.md": {
+      "src_sha256": "954a8b072aff5b83805a3272b018af982d2208c43c563e8c930597577bf3e68e"
+    },
+    "docs/skills/finance/finance.md": {
+      "src_sha256": "79829e715dc05616a36492416724f54e67cc2be28eb3e1619d7e5c544711d490"
+    },
+    "docs/skills/finance/financial-analyst.md": {
+      "src_sha256": "29bca3c1d13829c67b3c7f7ea25279f70e3542d58a33968564dc550d888364c6"
+    },
+    "docs/skills/finance/saas-metrics-coach.md": {
+      "src_sha256": "a88e00fc1a686590eb80099911381f30f2e30e3ff56337bfbf9c3870d743fadf"
+    },
+    "docs/skills/marketing-skill/ab-test-setup.md": {
+      "src_sha256": "1dab5a881da8d591b76f1b97204684bafa3fd3605fd9f75008ed3a112535dd85"
+    },
+    "docs/skills/marketing-skill/ad-creative.md": {
+      "src_sha256": "368b007047ee137299e4300145e891c824afbb5621512bb37f7bdd3c941b24d5"
+    },
+    "docs/skills/marketing-skill/ai-seo.md": {
+      "src_sha256": "b0521585eccfd6932cb8f9ce3f9af004dfb95df7825d51542efeeda1eaba89d2"
+    },
+    "docs/skills/marketing-skill/analytics-tracking.md": {
+      "src_sha256": "476bc40b82e4ca11ad7fa802e862106bddb16bd156600752df9f6b56e7aeed9f"
+    },
+    "docs/skills/marketing-skill/app-store-optimization.md": {
+      "src_sha256": "364765aa7e76e291c73eb2bb2d48bb5029a07c39034eaa9fbd99fef8aa85be6d"
+    },
+    "docs/skills/marketing-skill/brand-guidelines.md": {
+      "src_sha256": "88d2a6be40491a31feb11929eb9ee0699d30db62d314ca4a53cb9cb8b1c829b3"
+    },
+    "docs/skills/marketing-skill/campaign-analytics.md": {
+      "src_sha256": "4f36155314a2b876e739eb7ec50ac125d680e9c1b8bcadd232ff51008e8959ee"
+    },
+    "docs/skills/marketing-skill/churn-prevention.md": {
+      "src_sha256": "c1a4adc48d1afbd0b5a37b9a6d2d062a6173614e1601343249a114cba9ca0940"
+    },
+    "docs/skills/marketing-skill/cold-email.md": {
+      "src_sha256": "3dba8caa94593b027a64a19591d65b3908d10620d03c9dbe3b7f8d51b070f4ab"
+    },
+    "docs/skills/marketing-skill/competitor-alternatives.md": {
+      "src_sha256": "7b2e2c477752dce61ecdea029c7a1d15d8767ec599ed91220898a9833eefaabd"
+    },
+    "docs/skills/marketing-skill/content-creator.md": {
+      "src_sha256": "c32553c64392894de13e8b1c73ad6559095fd034bdc19579d439b79296cebb67"
+    },
+    "docs/skills/marketing-skill/content-production.md": {
+      "src_sha256": "165bc7329bfc7f0e0b0d6c6f6ac8721ef8d2f77cd20ea4628cdfc6e980551585"
+    },
+    "docs/skills/marketing-skill/content-humanizer.md": {
+      "src_sha256": "900ac6f0057097579b781926c03f6b00cd0a85ca3b1394e6771f61a332963229"
+    },
+    "docs/skills/marketing-skill/content-strategy.md": {
+      "src_sha256": "2a8d9d8ac81697362e3873991a1add11d6b5cd3a09a44952cd06242149396e14"
+    },
+    "docs/skills/marketing-skill/copy-editing.md": {
+      "src_sha256": "16ce12521200008c915d6303a3da16e42d900151742be43358cacb0e6608b2dc"
+    },
+    "docs/skills/marketing-skill/email-sequence.md": {
+      "src_sha256": "7496af6b843267ec0cfafcc3ff0c1791776e9c3a10c70c421d6b17c6a0171f15"
+    },
+    "docs/skills/marketing-skill/copywriting.md": {
+      "src_sha256": "bec250ff71014495c01ce0bed4ff73bac1752dee5dfe2b7fa70717a0bde8bf65"
+    },
+    "docs/skills/marketing-skill/free-tool-strategy.md": {
+      "src_sha256": "ee903ed257300b1de6d57c2265f74e8183e57bfd9fb501f624aed8e15f319647"
+    },
+    "docs/skills/marketing-skill/launch-strategy.md": {
+      "src_sha256": "28d33ca2e0024cc0bfbd76888c20926d0775041bbe35f8d49506da6151b5ec81"
+    },
+    "docs/skills/marketing-skill/form-cro.md": {
+      "src_sha256": "cbb3dd3a54cc14a5c3928ba5e3e1aa6e972fa4ecaad32ab172d1cb19af66f665"
+    },
+    "docs/skills/marketing-skill/marketing-context.md": {
+      "src_sha256": "b531b0dcfc567aac39a07b7ede6bbce9e84bc7f359086b8ecdfa040f62471697"
+    },
+    "docs/skills/marketing-skill/marketing-ideas.md": {
+      "src_sha256": "4c8572df77c7accb98bf4bb893a96b692fc829d24a5c06b1d242970ecaf167a9"
+    },
+    "docs/skills/marketing-skill/marketing-demand-acquisition.md": {
+      "src_sha256": "9da9838606a80ec861ec98580d5181702cc1a8248b27dfea530ccbf3613881ec"
+    },
+    "docs/skills/marketing-skill/marketing-ops.md": {
+      "src_sha256": "e202554a6914ddcaa0acbe1b5f5c374066fce25ba5f5ef5bbe38ec7efb21b6fd"
+    },
+    "docs/skills/marketing-skill/marketing-skill.md": {
+      "src_sha256": "06be3016e6898ddcbeb54f3215e94e1a76a667ff10329eaa3b0fe3afdeb76cc6"
+    },
+    "docs/skills/marketing-skill/marketing-strategy-pmm.md": {
+      "src_sha256": "253604623deb50b099bdf25045dad5f0f06c39bba34f31cd72d837fab98396b8"
+    },
+    "docs/skills/marketing-skill/onboarding-cro.md": {
+      "src_sha256": "802defaa3b091855233b8b119365ea5275b38dfdcb3084fbaa1f034b2c1f93b2"
+    },
+    "docs/skills/marketing-skill/marketing-psychology.md": {
+      "src_sha256": "d0800b413dbeb66166a0c6328b47a928a8e3f7e4997d32a64fdec8acb512f443"
+    },
+    "docs/skills/marketing-skill/paid-ads.md": {
+      "src_sha256": "65d1f4a0f925b7be8c302616ee1b3df7fa8a692f6fa920bed1941a9849aa6210"
+    },
+    "docs/skills/marketing-skill/paywall-upgrade-cro.md": {
+      "src_sha256": "babcb306494ca80b9ddad2c7c5d9fbf23358a14a6446a9cb4c2ce1a38d4a9c9f"
+    },
+    "docs/skills/marketing-skill/popup-cro.md": {
+      "src_sha256": "87343872c7f74e01beb87cb836b78dfc5f227453f3ac96feacc3cb61a066254f"
+    },
+    "docs/skills/marketing-skill/pricing-strategy.md": {
+      "src_sha256": "162bcd15890a2b69daee9d49ad9e09e246a6be0e2ebdc03c3e584ba784e41fe0"
+    },
+    "docs/skills/marketing-skill/page-cro.md": {
+      "src_sha256": "0eef913905ba3befe99014f48660ff80468e04259acf94d328d20a07893a5921"
+    },
+    "docs/skills/marketing-skill/prompt-engineer-toolkit.md": {
+      "src_sha256": "9c16f3e6829bf39f16a2111451fac6ef276a0acb74ee3f290446945495db1bc0"
+    },
+    "docs/skills/marketing-skill/referral-program.md": {
+      "src_sha256": "0b1a21386e9a91007e37b714e62a15bba1e0a562fa0ec45b963b3c6b5ea4ebb5"
+    },
+    "docs/skills/marketing-skill/schema-markup.md": {
+      "src_sha256": "29ac702b2160c6d7ee9a14ad4b8c1c98af1034d8556dcfc09e7af64b09ed7720"
+    },
+    "docs/skills/marketing-skill/programmatic-seo.md": {
+      "src_sha256": "3ec138c89b46368098d5dfe3c745d66d0610c01b609b2532ba0a98f79c31a4b7"
+    },
+    "docs/skills/marketing-skill/signup-flow-cro.md": {
+      "src_sha256": "ac73bbf303e9362af36248e0fa0b4696eaab5f2d1db53a550a618c4d3164c21a"
+    },
+    "docs/skills/marketing-skill/site-architecture.md": {
+      "src_sha256": "c8aba67867dcd45a1bdb40cacb78cd182f9d64d0db1157281951c8b754e35749"
+    },
+    "docs/skills/marketing-skill/seo-audit.md": {
+      "src_sha256": "67f31fb65fd1568bc88339f53faa717ef04a5d68cfc020a2c96ebcff3c1c8178"
+    },
+    "docs/skills/marketing-skill/social-media-analyzer.md": {
+      "src_sha256": "401ac23d97e15c62c30cac3fd9cb91865e6781b4cba97342aa47a047d2dace0f"
+    },
+    "docs/skills/marketing-skill/social-content.md": {
+      "src_sha256": "5b40671223b2df480a00cbad7f91694e757c0278816a6393c652a903676ede4a"
+    },
+    "docs/skills/product-team/agile-product-owner.md": {
+      "src_sha256": "d42bce82411ff5bf4a897756738a38c176d3e6f766a4c1d6628fefce0f681312"
+    },
+    "docs/skills/product-team/competitive-teardown.md": {
+      "src_sha256": "fbf228a431661f6f83edd30b46734905340fbaf813625bd7ecc166d939213c94"
+    },
+    "docs/skills/marketing-skill/social-media-manager.md": {
+      "src_sha256": "0d1b2d357fb2ea2ce0887c223c81e8a900b72993a9ea23a94e33c8035f0f0428"
+    },
+    "docs/skills/product-team/landing-page-generator.md": {
+      "src_sha256": "b66707abae4a2f67f2934f1d56cefee936c4a78449fe00aa2f0052400eb9d8fd"
+    },
+    "docs/skills/product-team/product-manager-toolkit.md": {
+      "src_sha256": "361fe79e43a2ab02f4eff6abf91c0b8a90784b898d46087f543c81f0c7dea033"
+    },
+    "docs/skills/product-team/product-strategist.md": {
+      "src_sha256": "cae1b3db97f67a9645a6ff9661d23df0b7389afec3430eeb424edab249f2c04a"
+    },
+    "docs/skills/product-team/product-team.md": {
+      "src_sha256": "0f6cf9c1bdfea85335138bfba9f194bc3cc502efe7c628a990e9f339414e70ef"
+    },
+    "docs/skills/product-team/saas-scaffolder.md": {
+      "src_sha256": "01680209f73e4c1c7efd6ee8ba42988ebdf5e14ea14d4984ea7bac4130795a27"
+    },
+    "docs/skills/product-team/ui-design-system.md": {
+      "src_sha256": "74e1febd47449f5eb51ad58831fcd7e5cc9a0258fc1636c9269031f368a52158"
+    },
+    "docs/skills/product-team/ux-researcher-designer.md": {
+      "src_sha256": "cfbabc5c98c6f06db2fa7bc6974ebb8c3638ce7dd300c98ea82881aca1f98b38"
+    },
+    "docs/skills/project-management/atlassian-admin.md": {
+      "src_sha256": "515d89d9b9dce0ad5405bb6c32b42ea16fc28c5d5f1532af1d55fd391cb696b1"
+    },
+    "docs/skills/project-management/atlassian-templates.md": {
+      "src_sha256": "ab863caa6d76356b0a1c0c4034a62a228caa8ee01e319d7fb3297761547607e2"
+    },
+    "docs/skills/project-management/confluence-expert.md": {
+      "src_sha256": "4d8ed6c4c007854182a5023b65249bc480388235b706fb34cd0346fde83e172e"
+    },
+    "docs/skills/project-management/jira-expert.md": {
+      "src_sha256": "4d58b41cc424037e13390aa30f74080b38cc24625608da1cb495a397ddbd65e4"
+    },
+    "docs/skills/project-management/project-management.md": {
+      "src_sha256": "98a1055458ad8615540271218a5174bf7b8367bb93987a49353e8cae2ae5ee12"
+    },
+    "docs/skills/project-management/scrum-master.md": {
+      "src_sha256": "ee35451ef299eedbed4236b756328fc61a16e958fb429b452ebd8fe08263d222"
+    },
+    "docs/skills/project-management/senior-pm.md": {
+      "src_sha256": "da3e810241e6d480dd5ac09999863ccc608f10134d13d5c6d126a04cfb03f399"
+    },
+    "docs/skills/ra-qm-team/capa-officer.md": {
+      "src_sha256": "3f3cdb1d972cc40651d055fdfd97f26071881bd6ec36c148b144f689cc0e4f0f"
+    },
+    "docs/skills/ra-qm-team/fda-consultant-specialist.md": {
+      "src_sha256": "066e92d11900dc5f02c562a286ecc445a9947a0979f3c2969c9155b89a73ac8c"
+    },
+    "docs/skills/ra-qm-team/gdpr-dsgvo-expert.md": {
+      "src_sha256": "56aceafdc4fc4faf1f4ed276b77a8749dad14beba765c5631627f87e326ebb82"
+    },
+    "docs/skills/ra-qm-team/information-security-manager-iso27001.md": {
+      "src_sha256": "db09cba8e8c39e3a59fd9567ca9b043f9e96f1b0a9e65dc7070fd50c9fb7aa3b"
+    },
+    "docs/skills/ra-qm-team/isms-audit-expert.md": {
+      "src_sha256": "6cee2cc87537d5ed34275a2685a4a2e550b3ad12b9ac626ca587735424b3b6ac"
+    },
+    "docs/skills/ra-qm-team/mdr-745-specialist.md": {
+      "src_sha256": "c807895c81f0b71b31e93b72dcaac3cf896234add5299b9e690c4075a6ec6511"
+    },
+    "docs/skills/ra-qm-team/qms-audit-expert.md": {
+      "src_sha256": "f195fa18a4c04760c002ead256a70447828add5c705d8e48a804b38b4982c87a"
+    },
+    "docs/skills/ra-qm-team/quality-documentation-manager.md": {
+      "src_sha256": "bda53396d718b09be9ec866b68481430b81e7448a3aa232700f49897662dab51"
+    },
+    "docs/skills/ra-qm-team/quality-manager-qmr.md": {
+      "src_sha256": "85d584aa1b2be4e858a7c0b81474d2145a6c06c6674e7e86b2c979d646cb94df"
+    },
+    "docs/skills/ra-qm-team/ra-qm-team.md": {
+      "src_sha256": "f5096d5af37813b55ad7109881eaed2fbe0593cf840c38581e207660dd80a5a9"
+    },
+    "docs/skills/ra-qm-team/quality-manager-qms-iso13485.md": {
+      "src_sha256": "63669053abdec1bac30f023468b8998df5576545363f42101b18137f21381330"
+    },
+    "docs/skills/ra-qm-team/regulatory-affairs-head.md": {
+      "src_sha256": "9c66dd3eb807a525cc8ca8fc381b89d18f2dd000c76ab2a18c46c4d9209a6914"
+    },
+    "docs/skills/ra-qm-team/risk-management-specialist.md": {
+      "src_sha256": "5adcd120bd25a00fd9da57e45c9bd8d25cc08e2efe4681ada7e9535bbd8cd38d"
+    },
+    "docs/skills/c-level-advisor/index.md": {
+      "src_sha256": "271d363a27bd3bf73d8f4d2751d15cd3429107ecc02380e92a8dcc0442c829c0"
+    },
+    "docs/skills/engineering-team/index.md": {
+      "src_sha256": "51db0ccafda2fb95ebca13d182c3560f62bb7c588c596b8493a4c35270a33fb6"
+    },
+    "docs/skills/finance/index.md": {
+      "src_sha256": "b8f27e72fa63f874347b6b8c28d7cfb90a687f266a45cd469836b9380b529ab7"
+    },
+    "docs/skills/project-management/index.md": {
+      "src_sha256": "772cfee7e325dc30e7455aa58bcdda1846e923e3479231f98c1f2ac29b0bbd48"
+    },
+    "docs/skills/product-team/index.md": {
+      "src_sha256": "2ff2d93ca2a690f94700d7e1e3aa79c6e089b64a192e8826cc97d55c19f5bd49"
+    },
+    "docs/skills/ra-qm-team/index.md": {
+      "src_sha256": "94f0a567996b5590b7ca9839356bdfc2c614f2800d23ed502470f5bc4da24eb7"
+    },
+    "docs/skills/engineering/index.md": {
+      "src_sha256": "78f762cfc2849607d494f13eb55510534651f8c1d1e61a5461f4cf4bb257b8f5"
+    },
+    "docs/skills/marketing-skill/index.md": {
+      "src_sha256": "21f1354e0931b9b9ee6aa7db16cda2eee47a1d50ec1b9fd044c06699ca28e031"
+    }
+  },
+  "upstream_repo_head": "a028cc736cb0a0ab5d585d3e8ef7dd6cec20f266"
+}

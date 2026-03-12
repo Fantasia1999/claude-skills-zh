@@ -1,0 +1,339 @@
+site_name: Claude Code Skills 与插件（中文）
+site_description: "面向 Claude Code、OpenAI Codex、Gemini CLI 和 OpenClaw 的 171 个生产就绪技能、14 个智能体和 14 个斜杠命令。覆盖工程、产品、营销、合规等领域的可复用专业能力。"
+site_author: Alireza Rezvani
+repo_url: https://github.com/alirezarezvani/claude-skills
+repo_name: alirezarezvani/claude-skills
+copyright: "原作：Alireza Rezvani"
+docs_dir: translations/docs
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme)"
+      scheme: slate
+      primary: deep purple
+      accent: deep purple
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: deep purple
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.path
+    - navigation.top
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - header.autohide
+    - toc.follow
+    - announce.dismiss
+  icon:
+    repo: fontawesome/brands/github
+    annotation: material/chevron-right-circle
+
+plugins:
+  - search:
+      separator: '[\s\-\.]+'
+  - tags
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/alirezarezvani/claude-skills
+      name: GitHub
+    - icon: fontawesome/brands/x-twitter
+      link: https://twitter.com/nginitycloud
+      name: X / Twitter
+    - icon: fontawesome/brands/medium
+      link: https://alirezarezvani.medium.com
+      name: Medium
+  generator: false
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      permalink_title: 链接到本节
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+      combine_header_slug: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+nav:
+  - 首页: index.md
+  - 快速开始: getting-started.md
+  - 技能:
+    - 工程（核心）:
+      - 概览: skills/engineering-team/index.md
+      - AWS 解决方案架构师: skills/engineering-team/aws-solution-architect.md
+      - 代码审查助手: skills/engineering-team/code-reviewer.md
+      - 邮件模板构建器: skills/engineering-team/email-template-builder.md
+      - 故障指挥官: skills/engineering-team/incident-commander.md
+      - Microsoft 365 租户管理器: skills/engineering-team/ms365-tenant-manager.md
+      - Playwright Pro:
+        - Playwright Pro: skills/engineering-team/playwright-pro.md
+        - BrowserStack 集成: skills/engineering-team/playwright-pro-browserstack.md
+        - 覆盖率分析: skills/engineering-team/playwright-pro-coverage.md
+        - 修复不稳定测试: skills/engineering-team/playwright-pro-fix.md
+        - 生成测试: skills/engineering-team/playwright-pro-generate.md
+        - 初始化项目: skills/engineering-team/playwright-pro-init.md
+        - 迁移到 Playwright: skills/engineering-team/playwright-pro-migrate.md
+        - 智能测试报告: skills/engineering-team/playwright-pro-report.md
+        - 评审测试: skills/engineering-team/playwright-pro-review.md
+        - TestRail 集成: skills/engineering-team/playwright-pro-testrail.md
+      - 自我进化 Agent:
+        - 自我进化 Agent: skills/engineering-team/self-improving-agent.md
+        - 提取技能: skills/engineering-team/self-improving-agent-extract.md
+        - 固化经验: skills/engineering-team/self-improving-agent-promote.md
+        - 保存知识: skills/engineering-team/self-improving-agent-remember.md
+        - 评审记忆: skills/engineering-team/self-improving-agent-review.md
+        - 记忆状态: skills/engineering-team/self-improving-agent-status.md
+      - 高级架构师: skills/engineering-team/senior-architect.md
+      - 资深后端工程师: skills/engineering-team/senior-backend.md
+      - 资深计算机视觉工程师: skills/engineering-team/senior-computer-vision.md
+      - 高级数据工程师: skills/engineering-team/senior-data-engineer.md
+      - 资深数据科学家: skills/engineering-team/senior-data-scientist.md
+      - 高级 DevOps: skills/engineering-team/senior-devops.md
+      - Senior Frontend: skills/engineering-team/senior-frontend.md
+      - Senior Fullstack: skills/engineering-team/senior-fullstack.md
+      - 高级机器学习工程师: skills/engineering-team/senior-ml-engineer.md
+      - 高级提示词工程师: skills/engineering-team/senior-prompt-engineer.md
+      - 高级 QA 工程师: skills/engineering-team/senior-qa.md
+      - 高级 SecOps 工程师: skills/engineering-team/senior-secops.md
+      - 高级安全工程师: skills/engineering-team/senior-security.md
+      - Stripe 集成专家: skills/engineering-team/stripe-integration-expert.md
+      - TDD 指南: skills/engineering-team/tdd-guide.md
+      - 技术栈评估器: skills/engineering-team/tech-stack-evaluator.md
+    - 工程（POWERFUL）:
+      - 概览: skills/engineering/index.md
+      - 智能体设计器: skills/engineering/agent-designer.md
+      - 智能体工作流设计器: skills/engineering/agent-workflow-designer.md
+      - API 设计评审员: skills/engineering/api-design-reviewer.md
+      - API 测试套件构建器: skills/engineering/api-test-suite-builder.md
+      - 变更日志生成器: skills/engineering/changelog-generator.md
+      - CI/CD 流水线生成器: skills/engineering/ci-cd-pipeline-builder.md
+      - 代码库入职引导: skills/engineering/codebase-onboarding.md
+      - 数据库设计器: skills/engineering/database-designer.md
+      - 数据库架构设计器: skills/engineering/database-schema-designer.md
+      - 依赖审计员: skills/engineering/dependency-auditor.md
+      - 环境变量与机密管理器: skills/engineering/env-secrets-manager.md
+      - Git 工作树管理器: skills/engineering/git-worktree-manager.md
+      - 面试系统设计师: skills/engineering/interview-system-designer.md
+      - MCP 服务构建器: skills/engineering/mcp-server-builder.md
+      - 迁移架构师: skills/engineering/migration-architect.md
+      - Monorepo 导航员: skills/engineering/monorepo-navigator.md
+      - 可观测性设计师: skills/engineering/observability-designer.md
+      - 性能分析器: skills/engineering/performance-profiler.md
+      - PR 审查专家: skills/engineering/pr-review-expert.md
+      - RAG 架构师: skills/engineering/rag-architect.md
+      - 发布管理员: skills/engineering/release-manager.md
+      - 运维手册生成器: skills/engineering/runbook-generator.md
+      - 技能安全审计器: skills/engineering/skill-security-auditor.md
+      - 技能测试器: skills/engineering/skill-tester.md
+      - 技术债务追踪器: skills/engineering/tech-debt-tracker.md
+    - 产品:
+      - 概览: skills/product-team/index.md
+      - 敏捷产品负责人: skills/product-team/agile-product-owner.md
+      - 竞品拆解: skills/product-team/competitive-teardown.md
+      - 落地页生成器: skills/product-team/landing-page-generator.md
+      - 产品经理工具箱: skills/product-team/product-manager-toolkit.md
+      - 产品战略专家: skills/product-team/product-strategist.md
+      - SaaS 脚手架: skills/product-team/saas-scaffolder.md
+      - UI 设计系统: skills/product-team/ui-design-system.md
+      - UX 研究员与设计师: skills/product-team/ux-researcher-designer.md
+    - 营销:
+      - 概览: skills/marketing-skill/index.md
+      - A/B 测试设置: skills/marketing-skill/ab-test-setup.md
+      - 广告创意: skills/marketing-skill/ad-creative.md
+      - AI SEO: skills/marketing-skill/ai-seo.md
+      - 分析追踪: skills/marketing-skill/analytics-tracking.md
+      - 应用商店优化: skills/marketing-skill/app-store-optimization.md
+      - 品牌指南: skills/marketing-skill/brand-guidelines.md
+      - 活动分析: skills/marketing-skill/campaign-analytics.md
+      - 流失预防: skills/marketing-skill/churn-prevention.md
+      - 冷启动邮件外联: skills/marketing-skill/cold-email.md
+      - 竞品与替代方案: skills/marketing-skill/competitor-alternatives.md
+      - 内容创作者: skills/marketing-skill/content-creator.md
+      - 内容人性化专家: skills/marketing-skill/content-humanizer.md
+      - 内容制作: skills/marketing-skill/content-production.md
+      - 内容策略: skills/marketing-skill/content-strategy.md
+      - 文案编辑: skills/marketing-skill/copy-editing.md
+      - 营销文案写作: skills/marketing-skill/copywriting.md
+      - 邮件序列设计: skills/marketing-skill/email-sequence.md
+      - 表单 CRO: skills/marketing-skill/form-cro.md
+      - 免费工具策略: skills/marketing-skill/free-tool-strategy.md
+      - 发布策略: skills/marketing-skill/launch-strategy.md
+      - 营销上下文: skills/marketing-skill/marketing-context.md
+      - 营销需求挖掘与获客: skills/marketing-skill/marketing-demand-acquisition.md
+      - SaaS 营销创意: skills/marketing-skill/marketing-ideas.md
+      - 营销运营: skills/marketing-skill/marketing-ops.md
+      - 营销心理学: skills/marketing-skill/marketing-psychology.md
+      - 营销技能部门: skills/marketing-skill/marketing-skill.md
+      - 营销策略与 PMM: skills/marketing-skill/marketing-strategy-pmm.md
+      - 入职引导 CRO: skills/marketing-skill/onboarding-cro.md
+      - 页面 CRO: skills/marketing-skill/page-cro.md
+      - 付费广告: skills/marketing-skill/paid-ads.md
+      - 付费墙与升级 CRO: skills/marketing-skill/paywall-upgrade-cro.md
+      - 弹窗 CRO: skills/marketing-skill/popup-cro.md
+      - 定价策略: skills/marketing-skill/pricing-strategy.md
+      - 大规模自动化 SEO: skills/marketing-skill/programmatic-seo.md
+      - Prompt Engineer Toolkit: skills/marketing-skill/prompt-engineer-toolkit.md
+      - 推荐计划: skills/marketing-skill/referral-program.md
+      - Schema 标记实现: skills/marketing-skill/schema-markup.md
+      - SEO 审计: skills/marketing-skill/seo-audit.md
+      - 注册流程 CRO: skills/marketing-skill/signup-flow-cro.md
+      - 网站架构与内部链接: skills/marketing-skill/site-architecture.md
+      - 社交内容: skills/marketing-skill/social-content.md
+      - 社交媒体分析专家: skills/marketing-skill/social-media-analyzer.md
+      - 社交媒体经理: skills/marketing-skill/social-media-manager.md
+    - 项目管理:
+      - 概览: skills/project-management/index.md
+      - Atlassian 管理专家: skills/project-management/atlassian-admin.md
+      - Atlassian 模板与文件创建专家: skills/project-management/atlassian-templates.md
+      - Atlassian Confluence 专家: skills/project-management/confluence-expert.md
+      - Atlassian Jira 专家: skills/project-management/jira-expert.md
+      - Scrum Master 专家: skills/project-management/scrum-master.md
+      - 高级项目管理专家: skills/project-management/senior-pm.md
+    - C-Level 咨询:
+      - 概览: skills/c-level-advisor/index.md
+      - 智能体间协议: skills/c-level-advisor/agent-protocol.md
+      - 董事会简报生成器: skills/c-level-advisor/board-deck-builder.md
+      - 董事会会议协议: skills/c-level-advisor/board-meeting.md
+      - C-Level 咨询生态系统: skills/c-level-advisor/c-level-advisor.md
+      - CEO 顾问: skills/c-level-advisor/ceo-advisor.md
+      - CFO 顾问: skills/c-level-advisor/cfo-advisor.md
+      - 变革管理指南: skills/c-level-advisor/change-management.md
+      - 幕僚长: skills/c-level-advisor/chief-of-staff.md
+      - CHRO 顾问: skills/c-level-advisor/chro-advisor.md
+      - CISO 顾问: skills/c-level-advisor/ciso-advisor.md
+      - CMO 顾问: skills/c-level-advisor/cmo-advisor.md
+      - 公司操作系统: skills/c-level-advisor/company-os.md
+      - 竞争情报: skills/c-level-advisor/competitive-intel.md
+      - 公司背景引擎: skills/c-level-advisor/context-engine.md
+      - COO 顾问: skills/c-level-advisor/coo-advisor.md
+      - CPO 顾问: skills/c-level-advisor/cpo-advisor.md
+      - CRO 顾问: skills/c-level-advisor/cro-advisor.md
+      - C-Suite 入职引导: skills/c-level-advisor/cs-onboard.md
+      - CTO 顾问: skills/c-level-advisor/cto-advisor.md
+      - 文化架构师: skills/c-level-advisor/culture-architect.md
+      - 决策记录器: skills/c-level-advisor/decision-logger.md
+      - 执行导师:
+        - 执行导师: skills/c-level-advisor/executive-mentor.md
+        - 董事会准备: skills/c-level-advisor/executive-mentor-board-prep.md
+        - 事前检验: skills/c-level-advisor/executive-mentor-challenge.md
+        - 艰难决策: skills/c-level-advisor/executive-mentor-hard-call.md
+        - 复盘检讨: skills/c-level-advisor/executive-mentor-postmortem.md
+        - 压力测试: skills/c-level-advisor/executive-mentor-stress-test.md
+      - 创始人成长教练: skills/c-level-advisor/founder-coach.md
+      - 内部叙事构建器: skills/c-level-advisor/internal-narrative.md
+      - 国际扩张: skills/c-level-advisor/intl-expansion.md
+      - 并购手册: skills/c-level-advisor/ma-playbook.md
+      - 组织健康诊断: skills/c-level-advisor/org-health-diagnostic.md
+      - 情境战况室: skills/c-level-advisor/scenario-war-room.md
+      - 战略对齐引擎: skills/c-level-advisor/strategic-alignment.md
+    - 法规与质量:
+      - 概览: skills/ra-qm-team/index.md
+      - CAPA 专员: skills/ra-qm-team/capa-officer.md
+      - FDA 咨询专家: skills/ra-qm-team/fda-consultant-specialist.md
+      - GDPR/DSGVO 专家: skills/ra-qm-team/gdpr-dsgvo-expert.md
+      - ISO 27001 信息安全经理: skills/ra-qm-team/information-security-manager-iso27001.md
+      - ISMS 审计专家: skills/ra-qm-team/isms-audit-expert.md
+      - MDR 2017/745 专家: skills/ra-qm-team/mdr-745-specialist.md
+      - QMS 审计专家: skills/ra-qm-team/qms-audit-expert.md
+      - 质量文件管理员: skills/ra-qm-team/quality-documentation-manager.md
+      - 质量经理（QMR）: skills/ra-qm-team/quality-manager-qmr.md
+      - 质量经理 - ISO 13485: skills/ra-qm-team/quality-manager-qms-iso13485.md
+      - 法规事务负责人: skills/ra-qm-team/regulatory-affairs-head.md
+      - 风险管理专家: skills/ra-qm-team/risk-management-specialist.md
+    - 业务与增长:
+      - 概览: skills/business-growth/index.md
+      - 合同与提案撰写者: skills/business-growth/contract-and-proposal-writer.md
+      - 客户成功经理: skills/business-growth/customer-success-manager.md
+      - 营收运营: skills/business-growth/revenue-operations.md
+      - 销售工程师: skills/business-growth/sales-engineer.md
+    - 财务:
+      - 概览: skills/finance/index.md
+      - 财务分析师: skills/finance/financial-analyst.md
+      - SaaS 指标教练: skills/finance/saas-metrics-coach.md
+  - 智能体:
+    - 概览: agents/index.md
+    - 敏捷产品负责人 Agent: agents/cs-agile-product-owner.md
+    - CEO 顾问 Agent: agents/cs-ceo-advisor.md
+    - 内容创作者 Agent: agents/cs-content-creator.md
+    - CTO 顾问 Agent: agents/cs-cto-advisor.md
+    - 需求挖掘专家 Agent: agents/cs-demand-gen-specialist.md
+    - 工程负责人 Agent: agents/cs-engineering-lead.md
+    - 财务分析师 Agent: agents/cs-financial-analyst.md
+    - 增长策略师 Agent: agents/cs-growth-strategist.md
+    - 产品经理 Agent: agents/cs-product-manager.md
+    - 产品策略专家 Agent: agents/cs-product-strategist.md
+    - 项目经理 Agent: agents/cs-project-manager.md
+    - 质量与法规事务 Agent: agents/cs-quality-regulatory.md
+    - 资深工程师 Agent: agents/cs-senior-engineer.md
+    - UX 研究员 Agent: agents/cs-ux-researcher.md
+  - 斜杠命令:
+    - 概览: commands/index.md
+    - /changelog: commands/changelog.md
+    - /competitive-matrix: commands/competitive-matrix.md
+    - /financial-health: commands/financial-health.md
+    - /okr: commands/okr.md
+    - /persona: commands/persona.md
+    - /pipeline: commands/pipeline.md
+    - /project-health: commands/project-health.md
+    - /retro: commands/retro.md
+    - /rice: commands/rice.md
+    - /saas-health: commands/saas-health.md
+    - /sprint-health: commands/sprint-health.md
+    - /tdd: commands/tdd.md
+    - /tech-debt: commands/tech-debt.md
+    - /user-story: commands/user-story.md
